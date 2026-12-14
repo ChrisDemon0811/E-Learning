@@ -1,0 +1,98 @@
+{
+  "engine": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+  "tables": [
+    {
+      "tablename": "bai_hoc"
+    },
+    {
+      "tablename": "bai_kiem_tra"
+    },
+    {
+      "tablename": "bai_kiem_tra_cau_hoi"
+    },
+    {
+      "tablename": "buoc_lo_trinh"
+    },
+    {
+      "tablename": "cau_hoi"
+    },
+    {
+      "tablename": "cau_hoi_doan_tai_lieu"
+    },
+    {
+      "tablename": "chu_de"
+    },
+    {
+      "tablename": "chu_de_tien_quyet"
+    },
+    {
+      "tablename": "chuong"
+    },
+    {
+      "tablename": "dang_ky_khoa_hoc"
+    },
+    {
+      "tablename": "danh_gia_nang_luc"
+    },
+    {
+      "tablename": "dap_an"
+    },
+    {
+      "tablename": "doan_tai_lieu"
+    },
+    {
+      "tablename": "goi_y_khoa_hoc"
+    },
+    {
+      "tablename": "hoc_vien_quan_tam"
+    },
+    {
+      "tablename": "khoa_hoc"
+    },
+    {
+      "tablename": "khoa_hoc_the"
+    },
+    {
+      "tablename": "lich_su_tim_kiem"
+    },
+    {
+      "tablename": "linh_vuc"
+    },
+    {
+      "tablename": "lo_trinh_hoc_tap"
+    },
+    {
+      "tablename": "lua_chon"
+    },
+    {
+      "tablename": "luot_lam_bai"
+    },
+    {
+      "tablename": "luot_xem_khoa_hoc"
+    },
+    {
+      "tablename": "nang_luc_hoc_vien"
+    },
+    {
+      "tablename": "nguoi_dung"
+    },
+    {
+      "tablename": "nhat_ky_ai"
+    },
+    {
+      "tablename": "tai_lieu"
+    },
+    {
+      "tablename": "the"
+    },
+    {
+      "tablename": "tien_do_bai_hoc"
+    },
+    {
+      "tablename": "tra_loi"
+    },
+    {
+      "tablename": "vai_tro"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "e-learning-database",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:db": "node scripts/build-schema.mjs",
+    "test:db": "node tests/database.test.mjs",
+    "docs:db": "node scripts/database-docs.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "@electric-sql/pglite-pgvector": "0.1.3"
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "date_local":  "2026-12-13",
+    "timezone":  "Asia/Saigon",
+    "project_ref_from_workspace":  "derkuplzvtyulpobwyew",
+    "client":  "Supabase CLI 3.6.0",
+    "operation":  "db query --remote=derkuplzvtyulpobwyew --read-only",
+    "status":  "BLOCKED",
+    "http_status":  403,
+    "message":  "Your account does not have the necessary privileges to access this endpoint.",
+    "remote_identity_verified":  false,
+    "remote_catalog_read":  false,
+    "remote_business_data_read":  false,
+    "remote_migrations_applied":  [
+
+                                  ],
+    "remote_tests_executed":  false,
+    "local_docker":  "Docker Linux engine pipe unavailable; used PGlite with pgvector for isolated tests",
+    "mcp_oauth_login":  "SUCCESS: codex mcp login supabase completed",
+    "current_session_mcp_startup":  "Still Auth required after login; reload Codex session before querying or deploying"
+}

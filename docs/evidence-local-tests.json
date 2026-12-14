@@ -1,0 +1,173 @@
+{
+  "environment": "PGlite PostgreSQL; local Auth/Storage contracts, no hosted authentication or file service",
+  "results": [
+    {
+      "name": "Schema compiles on PostgreSQL/PGlite with real pgvector",
+      "status": "PASS"
+    },
+    {
+      "name": "Exactly 31 public tables; all RLS enabled",
+      "status": "PASS"
+    },
+    {
+      "name": "Pre-existing Auth account is backfilled as student without trusting role metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Catalog confirms PK, FK indexes, HNSW, safe function paths and private PDF bucket",
+      "status": "PASS"
+    },
+    {
+      "name": "01-02 Auth insert creates student and ignores spoofed role",
+      "status": "PASS"
+    },
+    {
+      "name": "Auth email update synchronizes profile",
+      "status": "PASS"
+    },
+    {
+      "name": "03 Student cannot escalate role, read email, truncate or invoke internals",
+      "status": "PASS"
+    },
+    {
+      "name": "04 Instructor creates owned course",
+      "status": "PASS"
+    },
+    {
+      "name": "05 Instructor creates chapter, topic, lesson",
+      "status": "PASS"
+    },
+    {
+      "name": "06 Document metadata, storage RLS and RAG chunks",
+      "status": "PASS"
+    },
+    {
+      "name": "07-08 Approved questions and exactly one answer",
+      "status": "PASS"
+    },
+    {
+      "name": "Approved question cannot lose its answer/options",
+      "status": "PASS"
+    },
+    {
+      "name": "09 Publish exams; reject empty exam",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate exam ordering and publication of unapproved question rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "10 Students enroll by RPC; direct progress write denied",
+      "status": "PASS"
+    },
+    {
+      "name": "11 Students start valid own attempts",
+      "status": "PASS"
+    },
+    {
+      "name": "12 Valid answer accepted by RPC",
+      "status": "PASS"
+    },
+    {
+      "name": "13 Wrong exam question and mismatched option rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "14 Client cannot alter grade or AI/mastery results",
+      "status": "PASS"
+    },
+    {
+      "name": "15 No answers via SELECT, JOIN, RPC or correctness column",
+      "status": "PASS"
+    },
+    {
+      "name": "17-18 Submit, grade, evaluate and update true BKT",
+      "status": "PASS"
+    },
+    {
+      "name": "Submission retry does not duplicate grade or BKT",
+      "status": "PASS"
+    },
+    {
+      "name": "16 Post-submission edits denied; used exam and question immutable",
+      "status": "PASS"
+    },
+    {
+      "name": "19 Prerequisite relation and 20 cycle rejection including self-loop",
+      "status": "PASS"
+    },
+    {
+      "name": "21 Personal practice quiz, stored answers and evidence-based path",
+      "status": "PASS"
+    },
+    {
+      "name": "No answer leak from practice to any assessment",
+      "status": "PASS"
+    },
+    {
+      "name": "22 pgvector HNSW search filters hidden courses and wrong dimensions",
+      "status": "PASS"
+    },
+    {
+      "name": "23 Locked account loses protected access immediately",
+      "status": "PASS"
+    },
+    {
+      "name": "24 No cross-student attempts, personal exams or answers",
+      "status": "PASS"
+    },
+    {
+      "name": "25 No cross-instructor management or learner data",
+      "status": "PASS"
+    },
+    {
+      "name": "Admin reads protected course data; anon sees only public catalog",
+      "status": "PASS"
+    },
+    {
+      "name": "Backend lesson completion calculates enrollment percent",
+      "status": "PASS"
+    },
+    {
+      "name": "Canceled enrollment cannot record progress or answer",
+      "status": "PASS"
+    },
+    {
+      "name": "Parent moves/deletion cannot invalidate child scope/history",
+      "status": "PASS"
+    },
+    {
+      "name": "Deadline blocks late answers, expired submission still grades existing data",
+      "status": "PASS"
+    },
+    {
+      "name": "Database constraints reject cross-course records even for trusted backend",
+      "status": "PASS"
+    },
+    {
+      "name": "Checks reject invalid probability, lesson type, counts and sequence",
+      "status": "PASS"
+    },
+    {
+      "name": "Student-facing vs internal Storage metadata controls access; clients cannot overwrite",
+      "status": "PASS"
+    },
+    {
+      "name": "Raw question/answer/source permissions do not permit AI client writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Instructor roster RPC is course scoped and omits email",
+      "status": "PASS"
+    },
+    {
+      "name": "Recommendation feedback changes only the owning learner feedback",
+      "status": "PASS"
+    },
+    {
+      "name": "Initialization migration refuses an existing database without changing data",
+      "status": "PASS"
+    }
+  ]
+}

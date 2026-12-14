@@ -1,0 +1,5718 @@
+{
+  "columns": [
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "bai_hoc",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "bai_hoc",
+      "column_name": "chuong_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "bai_hoc",
+      "column_name": "chu_de_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "bai_hoc",
+      "column_name": "tieu_de",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "bai_hoc",
+      "column_name": "loai_noi_dung",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "bai_hoc",
+      "column_name": "duong_dan",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "bai_hoc",
+      "column_name": "noi_dung",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "bai_hoc",
+      "column_name": "thoi_luong",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "bai_hoc",
+      "column_name": "thu_tu",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "bai_kiem_tra",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "bai_kiem_tra",
+      "column_name": "khoa_hoc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "bai_kiem_tra",
+      "column_name": "chuong_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "bai_kiem_tra",
+      "column_name": "tieu_de",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "bai_kiem_tra",
+      "column_name": "loai",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "bai_kiem_tra",
+      "column_name": "thoi_gian_phut",
+      "is_nullable": "NO",
+      "column_default": "30"
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "bai_kiem_tra",
+      "column_name": "diem_dat",
+      "is_nullable": "NO",
+      "column_default": "50"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "bai_kiem_tra",
+      "column_name": "trang_thai",
+      "is_nullable": "NO",
+      "column_default": "'NHAP'::text"
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "bai_kiem_tra",
+      "column_name": "nguoi_tao_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "bai_kiem_tra",
+      "column_name": "ngay_tao",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "bai_kiem_tra",
+      "column_name": "muc_dich",
+      "is_nullable": "NO",
+      "column_default": "'DANH_GIA'::text"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "bai_kiem_tra",
+      "column_name": "pham_vi",
+      "is_nullable": "NO",
+      "column_default": "'KHOA_HOC'::text"
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "bai_kiem_tra",
+      "column_name": "hoc_vien_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "bai_kiem_tra",
+      "column_name": "cong_bo_dap_an_luc",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "bai_kiem_tra_cau_hoi",
+      "column_name": "bai_kiem_tra_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "bai_kiem_tra_cau_hoi",
+      "column_name": "cau_hoi_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "bai_kiem_tra_cau_hoi",
+      "column_name": "thu_tu",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "bai_kiem_tra_cau_hoi",
+      "column_name": "diem",
+      "is_nullable": "NO",
+      "column_default": "1"
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "buoc_lo_trinh",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "buoc_lo_trinh",
+      "column_name": "lo_trinh_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "buoc_lo_trinh",
+      "column_name": "thu_tu",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "buoc_lo_trinh",
+      "column_name": "loai_buoc",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "buoc_lo_trinh",
+      "column_name": "chu_de_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "buoc_lo_trinh",
+      "column_name": "bai_hoc_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "buoc_lo_trinh",
+      "column_name": "bai_kiem_tra_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "buoc_lo_trinh",
+      "column_name": "so_cau_luyen_tap",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "buoc_lo_trinh",
+      "column_name": "ly_do",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "buoc_lo_trinh",
+      "column_name": "trang_thai",
+      "is_nullable": "NO",
+      "column_default": "'CHUA_LAM'::text"
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "buoc_lo_trinh",
+      "column_name": "luot_hoan_thanh_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "cau_hoi",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "cau_hoi",
+      "column_name": "chu_de_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "cau_hoi",
+      "column_name": "tai_lieu_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "cau_hoi",
+      "column_name": "nguoi_tao_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "cau_hoi",
+      "column_name": "noi_dung",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "cau_hoi",
+      "column_name": "do_kho",
+      "is_nullable": "NO",
+      "column_default": "'TRUNG_BINH'::text"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "cau_hoi",
+      "column_name": "nguon_tao",
+      "is_nullable": "NO",
+      "column_default": "'THU_CONG'::text"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "cau_hoi",
+      "column_name": "trang_thai_duyet",
+      "is_nullable": "NO",
+      "column_default": "'CHO_DUYET'::text"
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "cau_hoi",
+      "column_name": "nguoi_duyet_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "cau_hoi",
+      "column_name": "ngay_tao",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "cau_hoi_doan_tai_lieu",
+      "column_name": "cau_hoi_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "cau_hoi_doan_tai_lieu",
+      "column_name": "doan_tai_lieu_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "chu_de",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "chu_de",
+      "column_name": "chuong_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "chu_de",
+      "column_name": "ten",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "chu_de",
+      "column_name": "mo_ta",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "float8",
+      "data_type": "double precision",
+      "table_name": "chu_de",
+      "column_name": "bkt_p_l0",
+      "is_nullable": "NO",
+      "column_default": "0.2"
+    },
+    {
+      "udt_name": "float8",
+      "data_type": "double precision",
+      "table_name": "chu_de",
+      "column_name": "bkt_p_t",
+      "is_nullable": "NO",
+      "column_default": "0.1"
+    },
+    {
+      "udt_name": "float8",
+      "data_type": "double precision",
+      "table_name": "chu_de",
+      "column_name": "bkt_p_g",
+      "is_nullable": "NO",
+      "column_default": "0.2"
+    },
+    {
+      "udt_name": "float8",
+      "data_type": "double precision",
+      "table_name": "chu_de",
+      "column_name": "bkt_p_s",
+      "is_nullable": "NO",
+      "column_default": "0.1"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "chu_de",
+      "column_name": "bkt_phien_ban",
+      "is_nullable": "NO",
+      "column_default": "'bkt-v1'::text"
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "chu_de_tien_quyet",
+      "column_name": "chu_de_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "chu_de_tien_quyet",
+      "column_name": "chu_de_tien_quyet_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "chuong",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "chuong",
+      "column_name": "khoa_hoc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "chuong",
+      "column_name": "tieu_de",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "chuong",
+      "column_name": "thu_tu",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "dang_ky_khoa_hoc",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "dang_ky_khoa_hoc",
+      "column_name": "hoc_vien_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "dang_ky_khoa_hoc",
+      "column_name": "khoa_hoc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "dang_ky_khoa_hoc",
+      "column_name": "ngay_dang_ky",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "dang_ky_khoa_hoc",
+      "column_name": "trang_thai",
+      "is_nullable": "NO",
+      "column_default": "'DANG_HOC'::text"
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "dang_ky_khoa_hoc",
+      "column_name": "tien_do_phan_tram",
+      "is_nullable": "NO",
+      "column_default": "0"
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "luot_lam_bai_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "hoc_vien_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "chu_de_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "so_cau",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "so_cau_dung",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "ty_le_dung",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "muc_do",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "nhan_xet",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "ngay_tao",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "bkt_phien_ban",
+      "is_nullable": "NO",
+      "column_default": "'bkt-v1'::text"
+    },
+    {
+      "udt_name": "jsonb",
+      "data_type": "jsonb",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "bkt_tham_so",
+      "is_nullable": "NO",
+      "column_default": "'{}'::jsonb"
+    },
+    {
+      "udt_name": "float8",
+      "data_type": "double precision",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "xac_suat_truoc",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "float8",
+      "data_type": "double precision",
+      "table_name": "danh_gia_nang_luc",
+      "column_name": "xac_suat_sau",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "dap_an",
+      "column_name": "cau_hoi_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "dap_an",
+      "column_name": "lua_chon_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "dap_an",
+      "column_name": "giai_thich",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "doan_tai_lieu",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "doan_tai_lieu",
+      "column_name": "tai_lieu_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "doan_tai_lieu",
+      "column_name": "noi_dung",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "doan_tai_lieu",
+      "column_name": "trang_bat_dau",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "doan_tai_lieu",
+      "column_name": "trang_ket_thuc",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "doan_tai_lieu",
+      "column_name": "thu_tu",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "vector",
+      "data_type": "USER-DEFINED",
+      "table_name": "doan_tai_lieu",
+      "column_name": "embedding",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "doan_tai_lieu",
+      "column_name": "embedding_model",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "doan_tai_lieu",
+      "column_name": "ngay_tao",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "goi_y_khoa_hoc",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "goi_y_khoa_hoc",
+      "column_name": "hoc_vien_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "goi_y_khoa_hoc",
+      "column_name": "khoa_hoc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "goi_y_khoa_hoc",
+      "column_name": "diem_phu_hop",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "goi_y_khoa_hoc",
+      "column_name": "ly_do",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "bool",
+      "data_type": "boolean",
+      "table_name": "goi_y_khoa_hoc",
+      "column_name": "da_xem",
+      "is_nullable": "NO",
+      "column_default": "false"
+    },
+    {
+      "udt_name": "bool",
+      "data_type": "boolean",
+      "table_name": "goi_y_khoa_hoc",
+      "column_name": "da_dang_ky",
+      "is_nullable": "NO",
+      "column_default": "false"
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "goi_y_khoa_hoc",
+      "column_name": "ngay_tao",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "goi_y_khoa_hoc",
+      "column_name": "phien_ban_thuat_toan",
+      "is_nullable": "NO",
+      "column_default": "'content-v1'::text"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "goi_y_khoa_hoc",
+      "column_name": "phan_hoi",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "hoc_vien_quan_tam",
+      "column_name": "hoc_vien_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "hoc_vien_quan_tam",
+      "column_name": "linh_vuc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "khoa_hoc",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "khoa_hoc",
+      "column_name": "giang_vien_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "khoa_hoc",
+      "column_name": "linh_vuc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "khoa_hoc",
+      "column_name": "tieu_de",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "khoa_hoc",
+      "column_name": "mo_ta",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "khoa_hoc",
+      "column_name": "cap_do",
+      "is_nullable": "NO",
+      "column_default": "'CO_BAN'::text"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "khoa_hoc",
+      "column_name": "anh_bia",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "khoa_hoc",
+      "column_name": "trang_thai",
+      "is_nullable": "NO",
+      "column_default": "'NHAP'::text"
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "khoa_hoc",
+      "column_name": "ngay_tao",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "vector",
+      "data_type": "USER-DEFINED",
+      "table_name": "khoa_hoc",
+      "column_name": "embedding",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "khoa_hoc",
+      "column_name": "embedding_model",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "khoa_hoc",
+      "column_name": "embedding_updated_at",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "khoa_hoc_the",
+      "column_name": "khoa_hoc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "khoa_hoc_the",
+      "column_name": "the_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "lich_su_tim_kiem",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "lich_su_tim_kiem",
+      "column_name": "nguoi_dung_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "lich_su_tim_kiem",
+      "column_name": "tu_khoa",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "lich_su_tim_kiem",
+      "column_name": "thoi_gian",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "linh_vuc",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "linh_vuc",
+      "column_name": "ten",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "linh_vuc",
+      "column_name": "mo_ta",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "lo_trinh_hoc_tap",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "lo_trinh_hoc_tap",
+      "column_name": "hoc_vien_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "lo_trinh_hoc_tap",
+      "column_name": "khoa_hoc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "lo_trinh_hoc_tap",
+      "column_name": "luot_lam_bai_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "lo_trinh_hoc_tap",
+      "column_name": "loai",
+      "is_nullable": "NO",
+      "column_default": "'CHINH'::text"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "lo_trinh_hoc_tap",
+      "column_name": "tieu_de",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "lo_trinh_hoc_tap",
+      "column_name": "tom_tat",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "lo_trinh_hoc_tap",
+      "column_name": "trang_thai",
+      "is_nullable": "NO",
+      "column_default": "'DANG_THUC_HIEN'::text"
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "lo_trinh_hoc_tap",
+      "column_name": "ngay_tao",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "lua_chon",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "lua_chon",
+      "column_name": "cau_hoi_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "lua_chon",
+      "column_name": "noi_dung",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "lua_chon",
+      "column_name": "thu_tu",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "luot_lam_bai",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "luot_lam_bai",
+      "column_name": "hoc_vien_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "luot_lam_bai",
+      "column_name": "bai_kiem_tra_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "luot_lam_bai",
+      "column_name": "thoi_gian_bat_dau",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "luot_lam_bai",
+      "column_name": "thoi_gian_nop",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "luot_lam_bai",
+      "column_name": "so_cau_dung",
+      "is_nullable": "NO",
+      "column_default": "0"
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "luot_lam_bai",
+      "column_name": "tong_diem",
+      "is_nullable": "NO",
+      "column_default": "0"
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "luot_lam_bai",
+      "column_name": "ty_le_dung",
+      "is_nullable": "NO",
+      "column_default": "0"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "luot_lam_bai",
+      "column_name": "trang_thai",
+      "is_nullable": "NO",
+      "column_default": "'DANG_LAM'::text"
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "luot_lam_bai",
+      "column_name": "tong_so_cau",
+      "is_nullable": "NO",
+      "column_default": "0"
+    },
+    {
+      "udt_name": "numeric",
+      "data_type": "numeric",
+      "table_name": "luot_lam_bai",
+      "column_name": "diem_toi_da",
+      "is_nullable": "NO",
+      "column_default": "0"
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "luot_lam_bai",
+      "column_name": "han_nop",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "luot_xem_khoa_hoc",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "luot_xem_khoa_hoc",
+      "column_name": "nguoi_dung_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "luot_xem_khoa_hoc",
+      "column_name": "khoa_hoc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "luot_xem_khoa_hoc",
+      "column_name": "thoi_gian",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "nang_luc_hoc_vien",
+      "column_name": "hoc_vien_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "nang_luc_hoc_vien",
+      "column_name": "chu_de_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "float8",
+      "data_type": "double precision",
+      "table_name": "nang_luc_hoc_vien",
+      "column_name": "xac_suat_thanh_thao",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "nang_luc_hoc_vien",
+      "column_name": "tong_so_cau_da_lam",
+      "is_nullable": "NO",
+      "column_default": "0"
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "nang_luc_hoc_vien",
+      "column_name": "tong_so_cau_dung",
+      "is_nullable": "NO",
+      "column_default": "0"
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "nang_luc_hoc_vien",
+      "column_name": "lan_cap_nhat_cuoi",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "nguoi_dung",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int2",
+      "data_type": "smallint",
+      "table_name": "nguoi_dung",
+      "column_name": "vai_tro_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nguoi_dung",
+      "column_name": "email",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nguoi_dung",
+      "column_name": "ho_ten",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nguoi_dung",
+      "column_name": "anh_dai_dien",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nguoi_dung",
+      "column_name": "trang_thai",
+      "is_nullable": "NO",
+      "column_default": "'HOAT_DONG'::text"
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "nguoi_dung",
+      "column_name": "ngay_tao",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nguoi_dung",
+      "column_name": "hoc_vi",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nguoi_dung",
+      "column_name": "chuyen_mon",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nguoi_dung",
+      "column_name": "gioi_thieu",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nguoi_dung",
+      "column_name": "trinh_do",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nguoi_dung",
+      "column_name": "muc_tieu_hoc_tap",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "nhat_ky_ai",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "nhat_ky_ai",
+      "column_name": "nguoi_dung_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nhat_ky_ai",
+      "column_name": "muc_dich",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nhat_ky_ai",
+      "column_name": "mo_hinh",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nhat_ky_ai",
+      "column_name": "dau_vao",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "nhat_ky_ai",
+      "column_name": "ket_qua",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "nhat_ky_ai",
+      "column_name": "so_token",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "bool",
+      "data_type": "boolean",
+      "table_name": "nhat_ky_ai",
+      "column_name": "thanh_cong",
+      "is_nullable": "NO",
+      "column_default": "true"
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "nhat_ky_ai",
+      "column_name": "thoi_gian",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "tai_lieu",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "tai_lieu",
+      "column_name": "khoa_hoc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "tai_lieu",
+      "column_name": "chuong_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "uuid",
+      "data_type": "uuid",
+      "table_name": "tai_lieu",
+      "column_name": "nguoi_tai_len_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "tai_lieu",
+      "column_name": "ten_file",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "tai_lieu",
+      "column_name": "duong_dan",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "tai_lieu",
+      "column_name": "loai_file",
+      "is_nullable": "NO",
+      "column_default": "'PDF'::text"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "tai_lieu",
+      "column_name": "noi_dung_trich_xuat",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "tai_lieu",
+      "column_name": "trang_thai_xu_ly",
+      "is_nullable": "NO",
+      "column_default": "'CHUA_XU_LY'::text"
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "tai_lieu",
+      "column_name": "ngay_tai_len",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "tai_lieu",
+      "column_name": "pham_vi",
+      "is_nullable": "NO",
+      "column_default": "'NOI_BO'::text"
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "tai_lieu",
+      "column_name": "kich_thuoc_byte",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "tai_lieu",
+      "column_name": "mime_type",
+      "is_nullable": "NO",
+      "column_default": "'application/pdf'::text"
+    },
+    {
+      "udt_name": "int4",
+      "data_type": "integer",
+      "table_name": "tai_lieu",
+      "column_name": "so_trang",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "tai_lieu",
+      "column_name": "ma_bam_sha256",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "tai_lieu",
+      "column_name": "loi_xu_ly",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "tai_lieu",
+      "column_name": "ngay_xu_ly",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "the",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "the",
+      "column_name": "ten",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "tien_do_bai_hoc",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "tien_do_bai_hoc",
+      "column_name": "dang_ky_khoa_hoc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "tien_do_bai_hoc",
+      "column_name": "bai_hoc_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "tien_do_bai_hoc",
+      "column_name": "trang_thai",
+      "is_nullable": "NO",
+      "column_default": "'CHUA_HOC'::text"
+    },
+    {
+      "udt_name": "timestamptz",
+      "data_type": "timestamp with time zone",
+      "table_name": "tien_do_bai_hoc",
+      "column_name": "ngay_hoan_thanh",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "tra_loi",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "tra_loi",
+      "column_name": "luot_lam_bai_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "tra_loi",
+      "column_name": "cau_hoi_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "int8",
+      "data_type": "bigint",
+      "table_name": "tra_loi",
+      "column_name": "lua_chon_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "udt_name": "bool",
+      "data_type": "boolean",
+      "table_name": "tra_loi",
+      "column_name": "dung",
+      "is_nullable": "NO",
+      "column_default": "false"
+    },
+    {
+      "udt_name": "int2",
+      "data_type": "smallint",
+      "table_name": "vai_tro",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "vai_tro",
+      "column_name": "ma_vai_tro",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "vai_tro",
+      "column_name": "ten_vai_tro",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "udt_name": "text",
+      "data_type": "text",
+      "table_name": "vai_tro",
+      "column_name": "mo_ta",
+      "is_nullable": "YES",
+      "column_default": null
+    }
+  ],
+  "indexes": [
+    {
+      "indexdef": "CREATE UNIQUE INDEX nguoi_dung_pkey ON public.nguoi_dung USING btree (id)",
+      "indexname": "nguoi_dung_pkey",
+      "tablename": "nguoi_dung",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18017 ON public.nguoi_dung USING btree (vai_tro_id)",
+      "indexname": "ix_fk_18017",
+      "tablename": "nguoi_dung",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX tra_loi_pkey ON public.tra_loi USING btree (id)",
+      "indexname": "tra_loi_pkey",
+      "tablename": "tra_loi",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX tra_loi_luot_lam_bai_id_cau_hoi_id_key ON public.tra_loi USING btree (luot_lam_bai_id, cau_hoi_id)",
+      "indexname": "tra_loi_luot_lam_bai_id_cau_hoi_id_key",
+      "tablename": "tra_loi",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18361 ON public.tra_loi USING btree (cau_hoi_id)",
+      "indexname": "ix_fk_18361",
+      "tablename": "tra_loi",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18366 ON public.tra_loi USING btree (lua_chon_id, cau_hoi_id)",
+      "indexname": "ix_fk_18366",
+      "tablename": "tra_loi",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX vai_tro_pkey ON public.vai_tro USING btree (id)",
+      "indexname": "vai_tro_pkey",
+      "tablename": "vai_tro",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX vai_tro_ma_vai_tro_key ON public.vai_tro USING btree (ma_vai_tro)",
+      "indexname": "vai_tro_ma_vai_tro_key",
+      "tablename": "vai_tro",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX doan_tai_lieu_pkey ON public.doan_tai_lieu USING btree (id)",
+      "indexname": "doan_tai_lieu_pkey",
+      "tablename": "doan_tai_lieu",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX doan_tai_lieu_tai_lieu_id_thu_tu_key ON public.doan_tai_lieu USING btree (tai_lieu_id, thu_tu)",
+      "indexname": "doan_tai_lieu_tai_lieu_id_thu_tu_key",
+      "tablename": "doan_tai_lieu",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_doan_vector ON public.doan_tai_lieu USING hnsw (embedding vector_cosine_ops)",
+      "indexname": "ix_doan_vector",
+      "tablename": "doan_tai_lieu",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX cau_hoi_doan_tai_lieu_pkey ON public.cau_hoi_doan_tai_lieu USING btree (cau_hoi_id, doan_tai_lieu_id)",
+      "indexname": "cau_hoi_doan_tai_lieu_pkey",
+      "tablename": "cau_hoi_doan_tai_lieu",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18600 ON public.cau_hoi_doan_tai_lieu USING btree (doan_tai_lieu_id)",
+      "indexname": "ix_fk_18600",
+      "tablename": "cau_hoi_doan_tai_lieu",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX dang_ky_khoa_hoc_pkey ON public.dang_ky_khoa_hoc USING btree (id)",
+      "indexname": "dang_ky_khoa_hoc_pkey",
+      "tablename": "dang_ky_khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX dang_ky_khoa_hoc_hoc_vien_id_khoa_hoc_id_key ON public.dang_ky_khoa_hoc USING btree (hoc_vien_id, khoa_hoc_id)",
+      "indexname": "dang_ky_khoa_hoc_hoc_vien_id_khoa_hoc_id_key",
+      "tablename": "dang_ky_khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18295 ON public.dang_ky_khoa_hoc USING btree (khoa_hoc_id)",
+      "indexname": "ix_fk_18295",
+      "tablename": "dang_ky_khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX tien_do_bai_hoc_pkey ON public.tien_do_bai_hoc USING btree (id)",
+      "indexname": "tien_do_bai_hoc_pkey",
+      "tablename": "tien_do_bai_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX tien_do_bai_hoc_dang_ky_khoa_hoc_id_bai_hoc_id_key ON public.tien_do_bai_hoc USING btree (dang_ky_khoa_hoc_id, bai_hoc_id)",
+      "indexname": "tien_do_bai_hoc_dang_ky_khoa_hoc_id_bai_hoc_id_key",
+      "tablename": "tien_do_bai_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18317 ON public.tien_do_bai_hoc USING btree (bai_hoc_id)",
+      "indexname": "ix_fk_18317",
+      "tablename": "tien_do_bai_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX luot_lam_bai_pkey ON public.luot_lam_bai USING btree (id)",
+      "indexname": "luot_lam_bai_pkey",
+      "tablename": "luot_lam_bai",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX uq_luot_lam_bai_dang_lam ON public.luot_lam_bai USING btree (hoc_vien_id, bai_kiem_tra_id) WHERE (trang_thai = 'DANG_LAM'::text)",
+      "indexname": "uq_luot_lam_bai_dang_lam",
+      "tablename": "luot_lam_bai",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18341 ON public.luot_lam_bai USING btree (bai_kiem_tra_id)",
+      "indexname": "ix_fk_18341",
+      "tablename": "luot_lam_bai",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18336 ON public.luot_lam_bai USING btree (hoc_vien_id)",
+      "indexname": "ix_fk_18336",
+      "tablename": "luot_lam_bai",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX danh_gia_nang_luc_pkey ON public.danh_gia_nang_luc USING btree (id)",
+      "indexname": "danh_gia_nang_luc_pkey",
+      "tablename": "danh_gia_nang_luc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX danh_gia_nang_luc_luot_lam_bai_id_chu_de_id_key ON public.danh_gia_nang_luc USING btree (luot_lam_bai_id, chu_de_id)",
+      "indexname": "danh_gia_nang_luc_luot_lam_bai_id_chu_de_id_key",
+      "tablename": "danh_gia_nang_luc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18393 ON public.danh_gia_nang_luc USING btree (chu_de_id)",
+      "indexname": "ix_fk_18393",
+      "tablename": "danh_gia_nang_luc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18388 ON public.danh_gia_nang_luc USING btree (hoc_vien_id)",
+      "indexname": "ix_fk_18388",
+      "tablename": "danh_gia_nang_luc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX nang_luc_hoc_vien_pkey ON public.nang_luc_hoc_vien USING btree (hoc_vien_id, chu_de_id)",
+      "indexname": "nang_luc_hoc_vien_pkey",
+      "tablename": "nang_luc_hoc_vien",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18621 ON public.nang_luc_hoc_vien USING btree (chu_de_id)",
+      "indexname": "ix_fk_18621",
+      "tablename": "nang_luc_hoc_vien",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX lo_trinh_hoc_tap_pkey ON public.lo_trinh_hoc_tap USING btree (id)",
+      "indexname": "lo_trinh_hoc_tap_pkey",
+      "tablename": "lo_trinh_hoc_tap",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18411 ON public.lo_trinh_hoc_tap USING btree (hoc_vien_id)",
+      "indexname": "ix_fk_18411",
+      "tablename": "lo_trinh_hoc_tap",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18416 ON public.lo_trinh_hoc_tap USING btree (khoa_hoc_id)",
+      "indexname": "ix_fk_18416",
+      "tablename": "lo_trinh_hoc_tap",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18421 ON public.lo_trinh_hoc_tap USING btree (luot_lam_bai_id)",
+      "indexname": "ix_fk_18421",
+      "tablename": "lo_trinh_hoc_tap",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX buoc_lo_trinh_pkey ON public.buoc_lo_trinh USING btree (id)",
+      "indexname": "buoc_lo_trinh_pkey",
+      "tablename": "buoc_lo_trinh",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX buoc_lo_trinh_lo_trinh_id_thu_tu_key ON public.buoc_lo_trinh USING btree (lo_trinh_id, thu_tu)",
+      "indexname": "buoc_lo_trinh_lo_trinh_id_thu_tu_key",
+      "tablename": "buoc_lo_trinh",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18450 ON public.buoc_lo_trinh USING btree (bai_hoc_id)",
+      "indexname": "ix_fk_18450",
+      "tablename": "buoc_lo_trinh",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18455 ON public.buoc_lo_trinh USING btree (bai_kiem_tra_id)",
+      "indexname": "ix_fk_18455",
+      "tablename": "buoc_lo_trinh",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18445 ON public.buoc_lo_trinh USING btree (chu_de_id)",
+      "indexname": "ix_fk_18445",
+      "tablename": "buoc_lo_trinh",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18666 ON public.buoc_lo_trinh USING btree (luot_hoan_thanh_id)",
+      "indexname": "ix_fk_18666",
+      "tablename": "buoc_lo_trinh",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX hoc_vien_quan_tam_pkey ON public.hoc_vien_quan_tam USING btree (hoc_vien_id, linh_vuc_id)",
+      "indexname": "hoc_vien_quan_tam_pkey",
+      "tablename": "hoc_vien_quan_tam",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18470 ON public.hoc_vien_quan_tam USING btree (linh_vuc_id)",
+      "indexname": "ix_fk_18470",
+      "tablename": "hoc_vien_quan_tam",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX lich_su_tim_kiem_pkey ON public.lich_su_tim_kiem USING btree (id)",
+      "indexname": "lich_su_tim_kiem_pkey",
+      "tablename": "lich_su_tim_kiem",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18484 ON public.lich_su_tim_kiem USING btree (nguoi_dung_id)",
+      "indexname": "ix_fk_18484",
+      "tablename": "lich_su_tim_kiem",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX luot_xem_khoa_hoc_pkey ON public.luot_xem_khoa_hoc USING btree (id)",
+      "indexname": "luot_xem_khoa_hoc_pkey",
+      "tablename": "luot_xem_khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18501 ON public.luot_xem_khoa_hoc USING btree (khoa_hoc_id)",
+      "indexname": "ix_fk_18501",
+      "tablename": "luot_xem_khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18496 ON public.luot_xem_khoa_hoc USING btree (nguoi_dung_id)",
+      "indexname": "ix_fk_18496",
+      "tablename": "luot_xem_khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX goi_y_khoa_hoc_pkey ON public.goi_y_khoa_hoc USING btree (id)",
+      "indexname": "goi_y_khoa_hoc_pkey",
+      "tablename": "goi_y_khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18518 ON public.goi_y_khoa_hoc USING btree (hoc_vien_id)",
+      "indexname": "ix_fk_18518",
+      "tablename": "goi_y_khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18523 ON public.goi_y_khoa_hoc USING btree (khoa_hoc_id)",
+      "indexname": "ix_fk_18523",
+      "tablename": "goi_y_khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX nhat_ky_ai_pkey ON public.nhat_ky_ai USING btree (id)",
+      "indexname": "nhat_ky_ai_pkey",
+      "tablename": "nhat_ky_ai",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18539 ON public.nhat_ky_ai USING btree (nguoi_dung_id)",
+      "indexname": "ix_fk_18539",
+      "tablename": "nhat_ky_ai",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX linh_vuc_pkey ON public.linh_vuc USING btree (id)",
+      "indexname": "linh_vuc_pkey",
+      "tablename": "linh_vuc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX linh_vuc_ten_key ON public.linh_vuc USING btree (ten)",
+      "indexname": "linh_vuc_ten_key",
+      "tablename": "linh_vuc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX the_pkey ON public.the USING btree (id)",
+      "indexname": "the_pkey",
+      "tablename": "the",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX the_ten_key ON public.the USING btree (ten)",
+      "indexname": "the_ten_key",
+      "tablename": "the",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX khoa_hoc_the_pkey ON public.khoa_hoc_the USING btree (khoa_hoc_id, the_id)",
+      "indexname": "khoa_hoc_the_pkey",
+      "tablename": "khoa_hoc_the",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18075 ON public.khoa_hoc_the USING btree (the_id)",
+      "indexname": "ix_fk_18075",
+      "tablename": "khoa_hoc_the",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX chuong_pkey ON public.chuong USING btree (id)",
+      "indexname": "chuong_pkey",
+      "tablename": "chuong",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX chuong_khoa_hoc_id_thu_tu_key ON public.chuong USING btree (khoa_hoc_id, thu_tu)",
+      "indexname": "chuong_khoa_hoc_id_thu_tu_key",
+      "tablename": "chuong",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX chu_de_pkey ON public.chu_de USING btree (id)",
+      "indexname": "chu_de_pkey",
+      "tablename": "chu_de",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX chu_de_chuong_id_ten_key ON public.chu_de USING btree (chuong_id, ten)",
+      "indexname": "chu_de_chuong_id_ten_key",
+      "tablename": "chu_de",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX bai_hoc_pkey ON public.bai_hoc USING btree (id)",
+      "indexname": "bai_hoc_pkey",
+      "tablename": "bai_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX bai_hoc_chuong_id_thu_tu_key ON public.bai_hoc USING btree (chuong_id, thu_tu)",
+      "indexname": "bai_hoc_chuong_id_thu_tu_key",
+      "tablename": "bai_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18128 ON public.bai_hoc USING btree (chu_de_id)",
+      "indexname": "ix_fk_18128",
+      "tablename": "bai_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX lua_chon_pkey ON public.lua_chon USING btree (id)",
+      "indexname": "lua_chon_pkey",
+      "tablename": "lua_chon",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX lua_chon_cau_hoi_id_thu_tu_key ON public.lua_chon USING btree (cau_hoi_id, thu_tu)",
+      "indexname": "lua_chon_cau_hoi_id_thu_tu_key",
+      "tablename": "lua_chon",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX lua_chon_id_cau_hoi_id_key ON public.lua_chon USING btree (id, cau_hoi_id)",
+      "indexname": "lua_chon_id_cau_hoi_id_key",
+      "tablename": "lua_chon",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX dap_an_pkey ON public.dap_an USING btree (cau_hoi_id)",
+      "indexname": "dap_an_pkey",
+      "tablename": "dap_an",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18224 ON public.dap_an USING btree (lua_chon_id, cau_hoi_id)",
+      "indexname": "ix_fk_18224",
+      "tablename": "dap_an",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX bai_kiem_tra_pkey ON public.bai_kiem_tra USING btree (id)",
+      "indexname": "bai_kiem_tra_pkey",
+      "tablename": "bai_kiem_tra",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18249 ON public.bai_kiem_tra USING btree (chuong_id)",
+      "indexname": "ix_fk_18249",
+      "tablename": "bai_kiem_tra",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18646 ON public.bai_kiem_tra USING btree (hoc_vien_id)",
+      "indexname": "ix_fk_18646",
+      "tablename": "bai_kiem_tra",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18244 ON public.bai_kiem_tra USING btree (khoa_hoc_id)",
+      "indexname": "ix_fk_18244",
+      "tablename": "bai_kiem_tra",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18254 ON public.bai_kiem_tra USING btree (nguoi_tao_id)",
+      "indexname": "ix_fk_18254",
+      "tablename": "bai_kiem_tra",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX bai_kiem_tra_cau_hoi_pkey ON public.bai_kiem_tra_cau_hoi USING btree (bai_kiem_tra_id, cau_hoi_id)",
+      "indexname": "bai_kiem_tra_cau_hoi_pkey",
+      "tablename": "bai_kiem_tra_cau_hoi",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX bai_kiem_tra_cau_hoi_bai_kiem_tra_id_thu_tu_key ON public.bai_kiem_tra_cau_hoi USING btree (bai_kiem_tra_id, thu_tu)",
+      "indexname": "bai_kiem_tra_cau_hoi_bai_kiem_tra_id_thu_tu_key",
+      "tablename": "bai_kiem_tra_cau_hoi",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18270 ON public.bai_kiem_tra_cau_hoi USING btree (cau_hoi_id)",
+      "indexname": "ix_fk_18270",
+      "tablename": "bai_kiem_tra_cau_hoi",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX chu_de_tien_quyet_pkey ON public.chu_de_tien_quyet USING btree (chu_de_id, chu_de_tien_quyet_id)",
+      "indexname": "chu_de_tien_quyet_pkey",
+      "tablename": "chu_de_tien_quyet",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18637 ON public.chu_de_tien_quyet USING btree (chu_de_tien_quyet_id)",
+      "indexname": "ix_fk_18637",
+      "tablename": "chu_de_tien_quyet",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX khoa_hoc_pkey ON public.khoa_hoc USING btree (id)",
+      "indexname": "khoa_hoc_pkey",
+      "tablename": "khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_khoa_vector ON public.khoa_hoc USING hnsw (embedding vector_cosine_ops)",
+      "indexname": "ix_khoa_vector",
+      "tablename": "khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18055 ON public.khoa_hoc USING btree (giang_vien_id)",
+      "indexname": "ix_fk_18055",
+      "tablename": "khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18060 ON public.khoa_hoc USING btree (linh_vuc_id)",
+      "indexname": "ix_fk_18060",
+      "tablename": "khoa_hoc",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX tai_lieu_pkey ON public.tai_lieu USING btree (id)",
+      "indexname": "tai_lieu_pkey",
+      "tablename": "tai_lieu",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX uq_tai_lieu_duong_dan ON public.tai_lieu USING btree (duong_dan)",
+      "indexname": "uq_tai_lieu_duong_dan",
+      "tablename": "tai_lieu",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18150 ON public.tai_lieu USING btree (chuong_id)",
+      "indexname": "ix_fk_18150",
+      "tablename": "tai_lieu",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18145 ON public.tai_lieu USING btree (khoa_hoc_id)",
+      "indexname": "ix_fk_18145",
+      "tablename": "tai_lieu",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18155 ON public.tai_lieu USING btree (nguoi_tai_len_id)",
+      "indexname": "ix_fk_18155",
+      "tablename": "tai_lieu",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE UNIQUE INDEX cau_hoi_pkey ON public.cau_hoi USING btree (id)",
+      "indexname": "cau_hoi_pkey",
+      "tablename": "cau_hoi",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18175 ON public.cau_hoi USING btree (chu_de_id)",
+      "indexname": "ix_fk_18175",
+      "tablename": "cau_hoi",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18190 ON public.cau_hoi USING btree (nguoi_duyet_id)",
+      "indexname": "ix_fk_18190",
+      "tablename": "cau_hoi",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18185 ON public.cau_hoi USING btree (nguoi_tao_id)",
+      "indexname": "ix_fk_18185",
+      "tablename": "cau_hoi",
+      "schemaname": "public",
+      "tablespace": null
+    },
+    {
+      "indexdef": "CREATE INDEX ix_fk_18180 ON public.cau_hoi USING btree (tai_lieu_id)",
+      "indexname": "ix_fk_18180",
+      "tablename": "cau_hoi",
+      "schemaname": "public",
+      "tablespace": null
+    }
+  ],
+  "policies": [
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "nguoi_dung",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "linh_vuc",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "the",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "khoa_hoc_the",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "dap_an",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "dang_ky_khoa_hoc",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "tra_loi",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "lo_trinh_hoc_tap",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "hoc_vien_quan_tam",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "lich_su_tim_kiem",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "luot_xem_khoa_hoc",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "vai_tro",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "goi_y_khoa_hoc",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "khoa_hoc",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "chu_de",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "tai_lieu",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "doan_tai_lieu",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "cau_hoi_doan_tai_lieu",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "nang_luc_hoc_vien",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "chu_de_tien_quyet",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "bai_kiem_tra",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "luot_lam_bai",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "danh_gia_nang_luc",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "chuong",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "bai_hoc",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "lua_chon",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "cau_hoi",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "bai_kiem_tra_cau_hoi",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "buoc_lo_trinh",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "nhat_ky_ai",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.hoat_dong()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "tien_do_bai_hoc",
+      "permissive": "RESTRICTIVE",
+      "policyname": "tai_khoan_hoat_dong",
+      "schemaname": "public",
+      "with_check": "private.hoat_dong()"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "true",
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "tablename": "vai_tro",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_vai_tro",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "true",
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "tablename": "linh_vuc",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_linh_vuc",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.la_admin()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "linh_vuc",
+      "permissive": "PERMISSIVE",
+      "policyname": "sua_linh_vuc",
+      "schemaname": "public",
+      "with_check": "private.la_admin()"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "true",
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "tablename": "the",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_the",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "qual": null,
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "khoa_hoc",
+      "permissive": "PERMISSIVE",
+      "policyname": "tao_khoa",
+      "schemaname": "public",
+      "with_check": "(private.la_admin() OR ((private.vai_tro_hien_tai() = 'GIANG_VIEN'::text) AND (giang_vien_id = ( SELECT auth.uid() AS uid))))"
+    },
+    {
+      "cmd": "ALL",
+      "qual": "(private.vai_tro_hien_tai() = ANY (ARRAY['ADMIN'::text, 'GIANG_VIEN'::text]))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "the",
+      "permissive": "PERMISSIVE",
+      "policyname": "sua_the",
+      "schemaname": "public",
+      "with_check": "(private.vai_tro_hien_tai() = ANY (ARRAY['ADMIN'::text, 'GIANG_VIEN'::text]))"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "((id = ( SELECT auth.uid() AS uid)) OR private.la_admin())",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "nguoi_dung",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_ho_so",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "qual": "(id = ( SELECT auth.uid() AS uid))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "nguoi_dung",
+      "permissive": "PERMISSIVE",
+      "policyname": "sua_ho_so",
+      "schemaname": "public",
+      "with_check": "(id = ( SELECT auth.uid() AS uid))"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "(trang_thai = 'DA_XUAT_BAN'::text)",
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "tablename": "khoa_hoc",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_khoa",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "((giang_vien_id = ( SELECT auth.uid() AS uid)) OR private.la_admin())",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "khoa_hoc",
+      "permissive": "PERMISSIVE",
+      "policyname": "chu_khoa_doc",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "qual": "private.quan_ly_khoa_hoc(id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "khoa_hoc",
+      "permissive": "PERMISSIVE",
+      "policyname": "sua_khoa",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(id)"
+    },
+    {
+      "cmd": "DELETE",
+      "qual": "private.quan_ly_khoa_hoc(id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "khoa_hoc",
+      "permissive": "PERMISSIVE",
+      "policyname": "xoa_khoa",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "(EXISTS ( SELECT 1\n   FROM khoa_hoc k\n  WHERE (k.id = khoa_hoc_the.khoa_hoc_id)))",
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "tablename": "khoa_hoc_the",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_the_khoa",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.quan_ly_khoa_hoc(khoa_hoc_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "khoa_hoc_the",
+      "permissive": "PERMISSIVE",
+      "policyname": "quan_ly",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(khoa_hoc_id)"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "false",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "khoa_hoc_the",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_noi_dung",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.quan_ly_khoa_hoc(khoa_hoc_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "chuong",
+      "permissive": "PERMISSIVE",
+      "policyname": "quan_ly",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(khoa_hoc_id)"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.duoc_hoc(khoa_hoc_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "chuong",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_noi_dung",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.quan_ly_khoa_hoc(private.khoa_chuong(chuong_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "chu_de",
+      "permissive": "PERMISSIVE",
+      "policyname": "quan_ly",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(private.khoa_chuong(chuong_id))"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.duoc_hoc(private.khoa_chuong(chuong_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "chu_de",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_noi_dung",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.quan_ly_khoa_hoc(private.khoa_chuong(chuong_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "bai_hoc",
+      "permissive": "PERMISSIVE",
+      "policyname": "quan_ly",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(private.khoa_chuong(chuong_id))"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.duoc_hoc(private.khoa_chuong(chuong_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "bai_hoc",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_noi_dung",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.quan_ly_khoa_hoc(khoa_hoc_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "tai_lieu",
+      "permissive": "PERMISSIVE",
+      "policyname": "quan_ly",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(khoa_hoc_id)"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "((pham_vi = 'HOC_VIEN'::text) AND private.duoc_hoc(khoa_hoc_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "tai_lieu",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_noi_dung",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.quan_ly_khoa_hoc(private.khoa_chu_de(chu_de_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "cau_hoi",
+      "permissive": "PERMISSIVE",
+      "policyname": "quan_ly",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(private.khoa_chu_de(chu_de_id))"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_cau_hoi(id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "cau_hoi",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_noi_dung",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.quan_ly_khoa_hoc(private.khoa_cau_hoi(cau_hoi_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "lua_chon",
+      "permissive": "PERMISSIVE",
+      "policyname": "quan_ly",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(private.khoa_cau_hoi(cau_hoi_id))"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_cau_hoi(cau_hoi_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "lua_chon",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_noi_dung",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.quan_ly_khoa_hoc(private.khoa_cau_hoi(cau_hoi_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "dap_an",
+      "permissive": "PERMISSIVE",
+      "policyname": "quan_ly",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(private.khoa_cau_hoi(cau_hoi_id))"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "false",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "dap_an",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_noi_dung",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.quan_ly_khoa_hoc(khoa_hoc_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "bai_kiem_tra",
+      "permissive": "PERMISSIVE",
+      "policyname": "quan_ly",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(khoa_hoc_id)"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_de(id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "bai_kiem_tra",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_noi_dung",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.quan_ly_khoa_hoc(private.khoa_de(bai_kiem_tra_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "bai_kiem_tra_cau_hoi",
+      "permissive": "PERMISSIVE",
+      "policyname": "quan_ly",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(private.khoa_de(bai_kiem_tra_id))"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_de(bai_kiem_tra_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "bai_kiem_tra_cau_hoi",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_noi_dung",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "ALL",
+      "qual": "private.quan_ly_khoa_hoc(private.khoa_chu_de(chu_de_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "chu_de_tien_quyet",
+      "permissive": "PERMISSIVE",
+      "policyname": "quan_ly",
+      "schemaname": "public",
+      "with_check": "private.quan_ly_khoa_hoc(private.khoa_chu_de(chu_de_id))"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.duoc_hoc(private.khoa_chu_de(chu_de_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "chu_de_tien_quyet",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_noi_dung",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.quan_ly_khoa_hoc(private.khoa_tai_lieu(tai_lieu_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "doan_tai_lieu",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_doan",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.quan_ly_khoa_hoc(private.khoa_cau_hoi(cau_hoi_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "cau_hoi_doan_tai_lieu",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_nguon",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_ca_nhan(hoc_vien_id, khoa_hoc_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "dang_ky_khoa_hoc",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_dang_ky",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_dang_ky(dang_ky_khoa_hoc_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "tien_do_bai_hoc",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_tien_do",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_ca_nhan(hoc_vien_id, private.khoa_de(bai_kiem_tra_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "luot_lam_bai",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_luot",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_luot(luot_lam_bai_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "tra_loi",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_tra_loi",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_ca_nhan(hoc_vien_id, private.khoa_chu_de(chu_de_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "danh_gia_nang_luc",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_danh_gia",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_ca_nhan(hoc_vien_id, private.khoa_chu_de(chu_de_id))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "nang_luc_hoc_vien",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_nang_luc",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_ca_nhan(hoc_vien_id, khoa_hoc_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "lo_trinh_hoc_tap",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_lo_trinh",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.xem_lo_trinh(lo_trinh_id)",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "buoc_lo_trinh",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_buoc",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "qual": null,
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "objects",
+      "permissive": "PERMISSIVE",
+      "policyname": "tai_lieu_them",
+      "schemaname": "storage",
+      "with_check": "((bucket_id = 'tai-lieu'::text) AND private.quan_ly_file(name))"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "((hoc_vien_id = ( SELECT auth.uid() AS uid)) OR private.la_admin())",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "hoc_vien_quan_tam",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_quan_tam",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "((nguoi_dung_id = ( SELECT auth.uid() AS uid)) OR private.la_admin())",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "lich_su_tim_kiem",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_tim_kiem",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "((nguoi_dung_id = ( SELECT auth.uid() AS uid)) OR private.la_admin())",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "luot_xem_khoa_hoc",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_luot_xem",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "(private.la_admin() OR ((hoc_vien_id = ( SELECT auth.uid() AS uid)) AND (EXISTS ( SELECT 1\n   FROM khoa_hoc k\n  WHERE ((k.id = goi_y_khoa_hoc.khoa_hoc_id) AND (k.trang_thai = 'DA_XUAT_BAN'::text))))))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "goi_y_khoa_hoc",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_goi_y",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "private.la_admin()",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "nhat_ky_ai",
+      "permissive": "PERMISSIVE",
+      "policyname": "doc_log",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "((bucket_id = 'tai-lieu'::text) AND private.xem_file(name))",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "objects",
+      "permissive": "PERMISSIVE",
+      "policyname": "tai_lieu_doc",
+      "schemaname": "storage",
+      "with_check": null
+    }
+  ],
+  "triggers": [
+    {
+      "table": "nguoi_dung",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.nguoi_dung FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "nguoi_dung",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.nguoi_dung FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "nguoi_dung",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.nguoi_dung DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "linh_vuc",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.linh_vuc FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "linh_vuc",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.linh_vuc FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "linh_vuc",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.linh_vuc DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "the",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.the FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "the",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.the FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "the",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.the DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "khoa_hoc_the",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.khoa_hoc_the FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "khoa_hoc_the",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.khoa_hoc_the FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "khoa_hoc_the",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.khoa_hoc_the DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "dap_an",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.dap_an FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "dap_an",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.dap_an FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "dap_an",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.dap_an DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "dang_ky_khoa_hoc",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.dang_ky_khoa_hoc FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "dang_ky_khoa_hoc",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.dang_ky_khoa_hoc FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "dang_ky_khoa_hoc",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.dang_ky_khoa_hoc DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "tra_loi",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.tra_loi FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "tra_loi",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.tra_loi FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "tra_loi",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.tra_loi DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "lo_trinh_hoc_tap",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.lo_trinh_hoc_tap FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "lo_trinh_hoc_tap",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.lo_trinh_hoc_tap FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "lo_trinh_hoc_tap",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.lo_trinh_hoc_tap DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "hoc_vien_quan_tam",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.hoc_vien_quan_tam FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "hoc_vien_quan_tam",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.hoc_vien_quan_tam FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "hoc_vien_quan_tam",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.hoc_vien_quan_tam DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "lich_su_tim_kiem",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.lich_su_tim_kiem FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "lich_su_tim_kiem",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.lich_su_tim_kiem FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "lich_su_tim_kiem",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.lich_su_tim_kiem DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "luot_xem_khoa_hoc",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.luot_xem_khoa_hoc FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "luot_xem_khoa_hoc",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.luot_xem_khoa_hoc FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "luot_xem_khoa_hoc",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.luot_xem_khoa_hoc DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "vai_tro",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.vai_tro FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "vai_tro",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.vai_tro FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "vai_tro",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.vai_tro DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "goi_y_khoa_hoc",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.goi_y_khoa_hoc FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "goi_y_khoa_hoc",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.goi_y_khoa_hoc FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "goi_y_khoa_hoc",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.goi_y_khoa_hoc DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "khoa_hoc",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.khoa_hoc FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "khoa_hoc",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.khoa_hoc FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "khoa_hoc",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.khoa_hoc DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "chu_de",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.chu_de FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "chu_de",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.chu_de FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "chu_de",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.chu_de DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "tai_lieu",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.tai_lieu FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "tai_lieu",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.tai_lieu FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "tai_lieu",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.tai_lieu DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "doan_tai_lieu",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.doan_tai_lieu FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "doan_tai_lieu",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.doan_tai_lieu FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "doan_tai_lieu",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.doan_tai_lieu DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "cau_hoi_doan_tai_lieu",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.cau_hoi_doan_tai_lieu FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "cau_hoi_doan_tai_lieu",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.cau_hoi_doan_tai_lieu FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "cau_hoi_doan_tai_lieu",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.cau_hoi_doan_tai_lieu DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "nang_luc_hoc_vien",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.nang_luc_hoc_vien FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "nang_luc_hoc_vien",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.nang_luc_hoc_vien FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "nang_luc_hoc_vien",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.nang_luc_hoc_vien DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "chu_de_tien_quyet",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.chu_de_tien_quyet FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "chu_de_tien_quyet",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.chu_de_tien_quyet FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "chu_de_tien_quyet",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.chu_de_tien_quyet DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "bai_kiem_tra",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.bai_kiem_tra FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "bai_kiem_tra",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.bai_kiem_tra FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "bai_kiem_tra",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.bai_kiem_tra DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "luot_lam_bai",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.luot_lam_bai FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "luot_lam_bai",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.luot_lam_bai FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "luot_lam_bai",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.luot_lam_bai DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "danh_gia_nang_luc",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.danh_gia_nang_luc FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "danh_gia_nang_luc",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.danh_gia_nang_luc FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "danh_gia_nang_luc",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.danh_gia_nang_luc DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "chuong",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.chuong FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "chuong",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.chuong FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "chuong",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.chuong DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "bai_hoc",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.bai_hoc FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "bai_hoc",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.bai_hoc FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "bai_hoc",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.bai_hoc DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "lua_chon",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.lua_chon FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "lua_chon",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.lua_chon FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "lua_chon",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.lua_chon DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "cau_hoi",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.cau_hoi FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "cau_hoi",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.cau_hoi FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "cau_hoi",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.cau_hoi DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.bai_kiem_tra_cau_hoi FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.bai_kiem_tra_cau_hoi FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.bai_kiem_tra_cau_hoi DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "buoc_lo_trinh",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.buoc_lo_trinh FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "buoc_lo_trinh",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.buoc_lo_trinh FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "buoc_lo_trinh",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.buoc_lo_trinh DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "nhat_ky_ai",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.nhat_ky_ai FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "nhat_ky_ai",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.nhat_ky_ai FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "nhat_ky_ai",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.nhat_ky_ai DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "tien_do_bai_hoc",
+      "definition": "CREATE TRIGGER khoa_ghi BEFORE INSERT OR DELETE OR UPDATE ON public.tien_do_bai_hoc FOR EACH STATEMENT EXECUTE FUNCTION private.khoa_ghi()"
+    },
+    {
+      "table": "tien_do_bai_hoc",
+      "definition": "CREATE TRIGGER bao_toan BEFORE DELETE OR UPDATE ON public.tien_do_bai_hoc FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "tien_do_bai_hoc",
+      "definition": "CREATE CONSTRAINT TRIGGER toan_ven AFTER INSERT OR DELETE OR UPDATE ON public.tien_do_bai_hoc DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_toan_ven()"
+    },
+    {
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "CREATE TRIGGER bao_toan_them BEFORE INSERT ON public.bai_kiem_tra_cau_hoi FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "lua_chon",
+      "definition": "CREATE TRIGGER bao_toan_them BEFORE INSERT ON public.lua_chon FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "dap_an",
+      "definition": "CREATE TRIGGER bao_toan_them BEFORE INSERT ON public.dap_an FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "cau_hoi_doan_tai_lieu",
+      "definition": "CREATE TRIGGER bao_toan_them BEFORE INSERT ON public.cau_hoi_doan_tai_lieu FOR EACH ROW EXECUTE FUNCTION private.bao_toan_lich_su()"
+    },
+    {
+      "table": "tien_do_bai_hoc",
+      "definition": "CREATE TRIGGER tinh_tien_do AFTER INSERT OR DELETE OR UPDATE ON public.tien_do_bai_hoc FOR EACH STATEMENT EXECUTE FUNCTION private.tinh_tien_do()"
+    },
+    {
+      "table": "bai_hoc",
+      "definition": "CREATE TRIGGER tinh_tien_do AFTER INSERT OR DELETE OR UPDATE ON public.bai_hoc FOR EACH STATEMENT EXECUTE FUNCTION private.tinh_tien_do()"
+    },
+    {
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "CREATE CONSTRAINT TRIGGER tach_cau AFTER INSERT OR DELETE OR UPDATE ON public.bai_kiem_tra_cau_hoi DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_loai_cau()"
+    },
+    {
+      "table": "bai_kiem_tra",
+      "definition": "CREATE CONSTRAINT TRIGGER tach_cau AFTER INSERT OR DELETE OR UPDATE ON public.bai_kiem_tra DEFERRABLE INITIALLY DEFERRED FOR EACH ROW EXECUTE FUNCTION private.kiem_tra_loai_cau()"
+    }
+  ],
+  "functions": [
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "name": "kiem_tra_loai_cau",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p_khoa_hoc_id bigint",
+      "name": "dang_ky_khoa_hoc",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p_dang_ky_id bigint",
+      "name": "huy_dang_ky",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "xem_luot",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "xem_dang_ky",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "xem_cau_hoi",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "p_khoa_hoc_id bigint, p_embedding vector, p_gioi_han integer",
+      "name": "tim_doan_tai_lieu",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "xem_lo_trinh",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p text",
+      "name": "xem_file",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p text",
+      "name": "quan_ly_file",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres",
+        "anon=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "quan_ly_khoa_hoc",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres",
+        "anon=X/postgres"
+      ],
+      "args": "",
+      "name": "vai_tro_hien_tai",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "dang_ky",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "huy_dang_ky",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "=X/postgres",
+        "postgres=X/postgres",
+        "anon=X/postgres",
+        "authenticated=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "",
+      "name": "rls_auto_enable",
+      "path": [
+        "search_path=pg_catalog"
+      ],
+      "schema": "public",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "name": "kiem_tra_toan_ven",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "name": "khoa_ghi",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "name": "dong_bo_auth",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "name": "yeu_cau_hoc_vien",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "name": "tinh_tien_do",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres"
+      ],
+      "args": "",
+      "name": "bao_toan_lich_su",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "",
+      "name": "hoat_dong",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "khoa_chuong",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "khoa_chu_de",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "khoa_cau_hoi",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "khoa_de",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "khoa_tai_lieu",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "duoc_hoc",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "h uuid, k bigint",
+      "name": "xem_ca_nhan",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "xem_de",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres",
+        "anon=X/postgres"
+      ],
+      "args": "",
+      "name": "la_admin",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "bat_dau",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint, c bigint, lua_chon bigint",
+      "name": "tra_loi",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "nop_bai",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "xem_loi_giai",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint, l bigint",
+      "name": "hoan_thanh_buoc",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p_bai_kiem_tra_id bigint",
+      "name": "bat_dau_bai",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p_luot_id bigint, p_cau_hoi_id bigint, p_lua_chon_id bigint",
+      "name": "gui_tra_loi",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p_luot_id bigint",
+      "name": "nop_bai",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p_luot_id bigint",
+      "name": "xem_loi_giai",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p_buoc_id bigint, p_luot_id bigint",
+      "name": "hoan_thanh_buoc",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "p_hoc_vien_id uuid, p_bai_hoc_id bigint",
+      "name": "xac_nhan_bai_hoc",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "h uuid, b bigint",
+      "name": "xac_nhan_bai_hoc",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "anon=X/postgres",
+        "authenticated=X/postgres",
+        "service_role=X/postgres"
+      ],
+      "args": "p_embedding vector, p_gioi_han integer",
+      "name": "tim_khoa_hoc",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p_khoa_hoc_id bigint",
+      "name": "danh_sach_hoc_vien",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint",
+      "name": "danh_sach_hoc_vien",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p_goi_y_id bigint, p_phan_hoi text",
+      "name": "phan_hoi_goi_y",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "public",
+      "definer": false
+    },
+    {
+      "acl": [
+        "postgres=X/postgres",
+        "authenticated=X/postgres"
+      ],
+      "args": "p bigint, phan_hoi_moi text",
+      "name": "phan_hoi_goi_y",
+      "path": [
+        "search_path=\"\""
+      ],
+      "schema": "private",
+      "definer": true
+    }
+  ],
+  "constraints": [
+    {
+      "name": "nguoi_dung_vai_tro_id_fkey",
+      "type": "f",
+      "table": "nguoi_dung",
+      "definition": "FOREIGN KEY (vai_tro_id) REFERENCES vai_tro(id)"
+    },
+    {
+      "name": "linh_vuc_pkey",
+      "type": "p",
+      "table": "linh_vuc",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "linh_vuc_ten_key",
+      "type": "u",
+      "table": "linh_vuc",
+      "definition": "UNIQUE (ten)"
+    },
+    {
+      "name": "the_pkey",
+      "type": "p",
+      "table": "the",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "the_ten_key",
+      "type": "u",
+      "table": "the",
+      "definition": "UNIQUE (ten)"
+    },
+    {
+      "name": "tai_lieu_chuong_id_fkey",
+      "type": "f",
+      "table": "tai_lieu",
+      "definition": "FOREIGN KEY (chuong_id) REFERENCES chuong(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "tai_lieu_nguoi_tai_len_id_fkey",
+      "type": "f",
+      "table": "tai_lieu",
+      "definition": "FOREIGN KEY (nguoi_tai_len_id) REFERENCES nguoi_dung(id)"
+    },
+    {
+      "name": "cau_hoi_do_kho_check",
+      "type": "c",
+      "table": "cau_hoi",
+      "definition": "CHECK ((do_kho = ANY (ARRAY['DE'::text, 'TRUNG_BINH'::text, 'KHO'::text])))"
+    },
+    {
+      "name": "cau_hoi_nguon_tao_check",
+      "type": "c",
+      "table": "cau_hoi",
+      "definition": "CHECK ((nguon_tao = ANY (ARRAY['THU_CONG'::text, 'AI'::text])))"
+    },
+    {
+      "name": "bai_kiem_tra_cau_hoi_pkey",
+      "type": "p",
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "PRIMARY KEY (bai_kiem_tra_id, cau_hoi_id)"
+    },
+    {
+      "name": "bai_kiem_tra_cau_hoi_bai_kiem_tra_id_fkey",
+      "type": "f",
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "FOREIGN KEY (bai_kiem_tra_id) REFERENCES bai_kiem_tra(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "vai_tro_pkey",
+      "type": "p",
+      "table": "vai_tro",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "vai_tro_ma_vai_tro_key",
+      "type": "u",
+      "table": "vai_tro",
+      "definition": "UNIQUE (ma_vai_tro)"
+    },
+    {
+      "name": "nguoi_dung_trang_thai_check",
+      "type": "c",
+      "table": "nguoi_dung",
+      "definition": "CHECK ((trang_thai = ANY (ARRAY['HOAT_DONG'::text, 'BI_KHOA'::text])))"
+    },
+    {
+      "name": "nguoi_dung_trinh_do_check",
+      "type": "c",
+      "table": "nguoi_dung",
+      "definition": "CHECK ((trinh_do = ANY (ARRAY['CO_BAN'::text, 'TRUNG_CAP'::text, 'NANG_CAO'::text])))"
+    },
+    {
+      "name": "nguoi_dung_pkey",
+      "type": "p",
+      "table": "nguoi_dung",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "nguoi_dung_id_fkey",
+      "type": "f",
+      "table": "nguoi_dung",
+      "definition": "FOREIGN KEY (id) REFERENCES auth.users(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "khoa_hoc_cap_do_check",
+      "type": "c",
+      "table": "khoa_hoc",
+      "definition": "CHECK ((cap_do = ANY (ARRAY['CO_BAN'::text, 'TRUNG_CAP'::text, 'NANG_CAO'::text])))"
+    },
+    {
+      "name": "khoa_hoc_trang_thai_check",
+      "type": "c",
+      "table": "khoa_hoc",
+      "definition": "CHECK ((trang_thai = ANY (ARRAY['NHAP'::text, 'DA_XUAT_BAN'::text, 'AN'::text])))"
+    },
+    {
+      "name": "khoa_hoc_pkey",
+      "type": "p",
+      "table": "khoa_hoc",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "khoa_hoc_giang_vien_id_fkey",
+      "type": "f",
+      "table": "khoa_hoc",
+      "definition": "FOREIGN KEY (giang_vien_id) REFERENCES nguoi_dung(id)"
+    },
+    {
+      "name": "khoa_hoc_linh_vuc_id_fkey",
+      "type": "f",
+      "table": "khoa_hoc",
+      "definition": "FOREIGN KEY (linh_vuc_id) REFERENCES linh_vuc(id)"
+    },
+    {
+      "name": "khoa_hoc_the_pkey",
+      "type": "p",
+      "table": "khoa_hoc_the",
+      "definition": "PRIMARY KEY (khoa_hoc_id, the_id)"
+    },
+    {
+      "name": "khoa_hoc_the_khoa_hoc_id_fkey",
+      "type": "f",
+      "table": "khoa_hoc_the",
+      "definition": "FOREIGN KEY (khoa_hoc_id) REFERENCES khoa_hoc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "khoa_hoc_the_the_id_fkey",
+      "type": "f",
+      "table": "khoa_hoc_the",
+      "definition": "FOREIGN KEY (the_id) REFERENCES the(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "chuong_pkey",
+      "type": "p",
+      "table": "chuong",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "chuong_khoa_hoc_id_thu_tu_key",
+      "type": "u",
+      "table": "chuong",
+      "definition": "UNIQUE (khoa_hoc_id, thu_tu) DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "chuong_khoa_hoc_id_fkey",
+      "type": "f",
+      "table": "chuong",
+      "definition": "FOREIGN KEY (khoa_hoc_id) REFERENCES khoa_hoc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "chu_de_pkey",
+      "type": "p",
+      "table": "chu_de",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "chu_de_chuong_id_ten_key",
+      "type": "u",
+      "table": "chu_de",
+      "definition": "UNIQUE (chuong_id, ten)"
+    },
+    {
+      "name": "chu_de_chuong_id_fkey",
+      "type": "f",
+      "table": "chu_de",
+      "definition": "FOREIGN KEY (chuong_id) REFERENCES chuong(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "bai_hoc_loai_noi_dung_check",
+      "type": "c",
+      "table": "bai_hoc",
+      "definition": "CHECK ((loai_noi_dung = ANY (ARRAY['VIDEO'::text, 'VAN_BAN'::text, 'TAI_LIEU'::text])))"
+    },
+    {
+      "name": "bai_hoc_pkey",
+      "type": "p",
+      "table": "bai_hoc",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "bai_hoc_chuong_id_thu_tu_key",
+      "type": "u",
+      "table": "bai_hoc",
+      "definition": "UNIQUE (chuong_id, thu_tu) DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "bai_hoc_chuong_id_fkey",
+      "type": "f",
+      "table": "bai_hoc",
+      "definition": "FOREIGN KEY (chuong_id) REFERENCES chuong(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "bai_hoc_chu_de_id_fkey",
+      "type": "f",
+      "table": "bai_hoc",
+      "definition": "FOREIGN KEY (chu_de_id) REFERENCES chu_de(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "tai_lieu_trang_thai_xu_ly_check",
+      "type": "c",
+      "table": "tai_lieu",
+      "definition": "CHECK ((trang_thai_xu_ly = ANY (ARRAY['CHUA_XU_LY'::text, 'DANG_XU_LY'::text, 'HOAN_TAT'::text, 'LOI'::text])))"
+    },
+    {
+      "name": "tai_lieu_pkey",
+      "type": "p",
+      "table": "tai_lieu",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "tai_lieu_khoa_hoc_id_fkey",
+      "type": "f",
+      "table": "tai_lieu",
+      "definition": "FOREIGN KEY (khoa_hoc_id) REFERENCES khoa_hoc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "cau_hoi_trang_thai_duyet_check",
+      "type": "c",
+      "table": "cau_hoi",
+      "definition": "CHECK ((trang_thai_duyet = ANY (ARRAY['CHO_DUYET'::text, 'DA_DUYET'::text, 'TU_CHOI'::text])))"
+    },
+    {
+      "name": "cau_hoi_pkey",
+      "type": "p",
+      "table": "cau_hoi",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "cau_hoi_chu_de_id_fkey",
+      "type": "f",
+      "table": "cau_hoi",
+      "definition": "FOREIGN KEY (chu_de_id) REFERENCES chu_de(id)"
+    },
+    {
+      "name": "cau_hoi_tai_lieu_id_fkey",
+      "type": "f",
+      "table": "cau_hoi",
+      "definition": "FOREIGN KEY (tai_lieu_id) REFERENCES tai_lieu(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "cau_hoi_nguoi_tao_id_fkey",
+      "type": "f",
+      "table": "cau_hoi",
+      "definition": "FOREIGN KEY (nguoi_tao_id) REFERENCES nguoi_dung(id)"
+    },
+    {
+      "name": "cau_hoi_nguoi_duyet_id_fkey",
+      "type": "f",
+      "table": "cau_hoi",
+      "definition": "FOREIGN KEY (nguoi_duyet_id) REFERENCES nguoi_dung(id)"
+    },
+    {
+      "name": "lua_chon_pkey",
+      "type": "p",
+      "table": "lua_chon",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "lua_chon_cau_hoi_id_thu_tu_key",
+      "type": "u",
+      "table": "lua_chon",
+      "definition": "UNIQUE (cau_hoi_id, thu_tu)"
+    },
+    {
+      "name": "lua_chon_id_cau_hoi_id_key",
+      "type": "u",
+      "table": "lua_chon",
+      "definition": "UNIQUE (id, cau_hoi_id)"
+    },
+    {
+      "name": "lua_chon_cau_hoi_id_fkey",
+      "type": "f",
+      "table": "lua_chon",
+      "definition": "FOREIGN KEY (cau_hoi_id) REFERENCES cau_hoi(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "dap_an_pkey",
+      "type": "p",
+      "table": "dap_an",
+      "definition": "PRIMARY KEY (cau_hoi_id)"
+    },
+    {
+      "name": "dap_an_cau_hoi_id_fkey",
+      "type": "f",
+      "table": "dap_an",
+      "definition": "FOREIGN KEY (cau_hoi_id) REFERENCES cau_hoi(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "dap_an_lua_chon_id_cau_hoi_id_fkey",
+      "type": "f",
+      "table": "dap_an",
+      "definition": "FOREIGN KEY (lua_chon_id, cau_hoi_id) REFERENCES lua_chon(id, cau_hoi_id)"
+    },
+    {
+      "name": "bai_kiem_tra_loai_check",
+      "type": "c",
+      "table": "bai_kiem_tra",
+      "definition": "CHECK ((loai = ANY (ARRAY['CHUONG'::text, 'KHOA_HOC'::text])))"
+    },
+    {
+      "name": "bai_kiem_tra_trang_thai_check",
+      "type": "c",
+      "table": "bai_kiem_tra",
+      "definition": "CHECK ((trang_thai = ANY (ARRAY['NHAP'::text, 'DA_XUAT_BAN'::text, 'AN'::text])))"
+    },
+    {
+      "name": "bai_kiem_tra_check",
+      "type": "c",
+      "table": "bai_kiem_tra",
+      "definition": "CHECK ((((loai = 'CHUONG'::text) AND (chuong_id IS NOT NULL)) OR ((loai = 'KHOA_HOC'::text) AND (chuong_id IS NULL))))"
+    },
+    {
+      "name": "bai_kiem_tra_pkey",
+      "type": "p",
+      "table": "bai_kiem_tra",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "bai_kiem_tra_khoa_hoc_id_fkey",
+      "type": "f",
+      "table": "bai_kiem_tra",
+      "definition": "FOREIGN KEY (khoa_hoc_id) REFERENCES khoa_hoc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "bai_kiem_tra_chuong_id_fkey",
+      "type": "f",
+      "table": "bai_kiem_tra",
+      "definition": "FOREIGN KEY (chuong_id) REFERENCES chuong(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "bai_kiem_tra_nguoi_tao_id_fkey",
+      "type": "f",
+      "table": "bai_kiem_tra",
+      "definition": "FOREIGN KEY (nguoi_tao_id) REFERENCES nguoi_dung(id)"
+    },
+    {
+      "name": "bai_kiem_tra_cau_hoi_cau_hoi_id_fkey",
+      "type": "f",
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "FOREIGN KEY (cau_hoi_id) REFERENCES cau_hoi(id)"
+    },
+    {
+      "name": "dang_ky_khoa_hoc_trang_thai_check",
+      "type": "c",
+      "table": "dang_ky_khoa_hoc",
+      "definition": "CHECK ((trang_thai = ANY (ARRAY['DANG_HOC'::text, 'HOAN_THANH'::text, 'HUY'::text])))"
+    },
+    {
+      "name": "dang_ky_khoa_hoc_tien_do_phan_tram_check",
+      "type": "c",
+      "table": "dang_ky_khoa_hoc",
+      "definition": "CHECK (((tien_do_phan_tram >= (0)::numeric) AND (tien_do_phan_tram <= (100)::numeric)))"
+    },
+    {
+      "name": "dang_ky_khoa_hoc_pkey",
+      "type": "p",
+      "table": "dang_ky_khoa_hoc",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "dang_ky_khoa_hoc_hoc_vien_id_khoa_hoc_id_key",
+      "type": "u",
+      "table": "dang_ky_khoa_hoc",
+      "definition": "UNIQUE (hoc_vien_id, khoa_hoc_id)"
+    },
+    {
+      "name": "dang_ky_khoa_hoc_hoc_vien_id_fkey",
+      "type": "f",
+      "table": "dang_ky_khoa_hoc",
+      "definition": "FOREIGN KEY (hoc_vien_id) REFERENCES nguoi_dung(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "dang_ky_khoa_hoc_khoa_hoc_id_fkey",
+      "type": "f",
+      "table": "dang_ky_khoa_hoc",
+      "definition": "FOREIGN KEY (khoa_hoc_id) REFERENCES khoa_hoc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "tien_do_bai_hoc_trang_thai_check",
+      "type": "c",
+      "table": "tien_do_bai_hoc",
+      "definition": "CHECK ((trang_thai = ANY (ARRAY['CHUA_HOC'::text, 'DANG_HOC'::text, 'HOAN_THANH'::text])))"
+    },
+    {
+      "name": "tien_do_bai_hoc_pkey",
+      "type": "p",
+      "table": "tien_do_bai_hoc",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "tien_do_bai_hoc_dang_ky_khoa_hoc_id_bai_hoc_id_key",
+      "type": "u",
+      "table": "tien_do_bai_hoc",
+      "definition": "UNIQUE (dang_ky_khoa_hoc_id, bai_hoc_id)"
+    },
+    {
+      "name": "tien_do_bai_hoc_dang_ky_khoa_hoc_id_fkey",
+      "type": "f",
+      "table": "tien_do_bai_hoc",
+      "definition": "FOREIGN KEY (dang_ky_khoa_hoc_id) REFERENCES dang_ky_khoa_hoc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "tien_do_bai_hoc_bai_hoc_id_fkey",
+      "type": "f",
+      "table": "tien_do_bai_hoc",
+      "definition": "FOREIGN KEY (bai_hoc_id) REFERENCES bai_hoc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "luot_lam_bai_trang_thai_check",
+      "type": "c",
+      "table": "luot_lam_bai",
+      "definition": "CHECK ((trang_thai = ANY (ARRAY['DANG_LAM'::text, 'DA_NOP'::text, 'HET_GIO'::text])))"
+    },
+    {
+      "name": "luot_lam_bai_pkey",
+      "type": "p",
+      "table": "luot_lam_bai",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "luot_lam_bai_hoc_vien_id_fkey",
+      "type": "f",
+      "table": "luot_lam_bai",
+      "definition": "FOREIGN KEY (hoc_vien_id) REFERENCES nguoi_dung(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "luot_lam_bai_bai_kiem_tra_id_fkey",
+      "type": "f",
+      "table": "luot_lam_bai",
+      "definition": "FOREIGN KEY (bai_kiem_tra_id) REFERENCES bai_kiem_tra(id)"
+    },
+    {
+      "name": "tra_loi_pkey",
+      "type": "p",
+      "table": "tra_loi",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "tra_loi_luot_lam_bai_id_cau_hoi_id_key",
+      "type": "u",
+      "table": "tra_loi",
+      "definition": "UNIQUE (luot_lam_bai_id, cau_hoi_id)"
+    },
+    {
+      "name": "tra_loi_luot_lam_bai_id_fkey",
+      "type": "f",
+      "table": "tra_loi",
+      "definition": "FOREIGN KEY (luot_lam_bai_id) REFERENCES luot_lam_bai(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "tra_loi_cau_hoi_id_fkey",
+      "type": "f",
+      "table": "tra_loi",
+      "definition": "FOREIGN KEY (cau_hoi_id) REFERENCES cau_hoi(id)"
+    },
+    {
+      "name": "buoc_lo_trinh_pkey",
+      "type": "p",
+      "table": "buoc_lo_trinh",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "tra_loi_lua_chon_id_cau_hoi_id_fkey",
+      "type": "f",
+      "table": "tra_loi",
+      "definition": "FOREIGN KEY (lua_chon_id, cau_hoi_id) REFERENCES lua_chon(id, cau_hoi_id)"
+    },
+    {
+      "name": "danh_gia_nang_luc_muc_do_check",
+      "type": "c",
+      "table": "danh_gia_nang_luc",
+      "definition": "CHECK ((muc_do = ANY (ARRAY['YEU'::text, 'TRUNG_BINH'::text, 'KHA'::text, 'GIOI'::text])))"
+    },
+    {
+      "name": "danh_gia_nang_luc_pkey",
+      "type": "p",
+      "table": "danh_gia_nang_luc",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "danh_gia_nang_luc_luot_lam_bai_id_chu_de_id_key",
+      "type": "u",
+      "table": "danh_gia_nang_luc",
+      "definition": "UNIQUE (luot_lam_bai_id, chu_de_id)"
+    },
+    {
+      "name": "danh_gia_nang_luc_luot_lam_bai_id_fkey",
+      "type": "f",
+      "table": "danh_gia_nang_luc",
+      "definition": "FOREIGN KEY (luot_lam_bai_id) REFERENCES luot_lam_bai(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "danh_gia_nang_luc_hoc_vien_id_fkey",
+      "type": "f",
+      "table": "danh_gia_nang_luc",
+      "definition": "FOREIGN KEY (hoc_vien_id) REFERENCES nguoi_dung(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "danh_gia_nang_luc_chu_de_id_fkey",
+      "type": "f",
+      "table": "danh_gia_nang_luc",
+      "definition": "FOREIGN KEY (chu_de_id) REFERENCES chu_de(id)"
+    },
+    {
+      "name": "lo_trinh_hoc_tap_loai_check",
+      "type": "c",
+      "table": "lo_trinh_hoc_tap",
+      "definition": "CHECK ((loai = ANY (ARRAY['CHINH'::text, 'ON_TAP'::text])))"
+    },
+    {
+      "name": "lo_trinh_hoc_tap_trang_thai_check",
+      "type": "c",
+      "table": "lo_trinh_hoc_tap",
+      "definition": "CHECK ((trang_thai = ANY (ARRAY['DANG_THUC_HIEN'::text, 'HOAN_THANH'::text, 'BO_QUA'::text])))"
+    },
+    {
+      "name": "lo_trinh_hoc_tap_pkey",
+      "type": "p",
+      "table": "lo_trinh_hoc_tap",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "lo_trinh_hoc_tap_hoc_vien_id_fkey",
+      "type": "f",
+      "table": "lo_trinh_hoc_tap",
+      "definition": "FOREIGN KEY (hoc_vien_id) REFERENCES nguoi_dung(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "lo_trinh_hoc_tap_khoa_hoc_id_fkey",
+      "type": "f",
+      "table": "lo_trinh_hoc_tap",
+      "definition": "FOREIGN KEY (khoa_hoc_id) REFERENCES khoa_hoc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "lo_trinh_hoc_tap_luot_lam_bai_id_fkey",
+      "type": "f",
+      "table": "lo_trinh_hoc_tap",
+      "definition": "FOREIGN KEY (luot_lam_bai_id) REFERENCES luot_lam_bai(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "buoc_lo_trinh_loai_buoc_check",
+      "type": "c",
+      "table": "buoc_lo_trinh",
+      "definition": "CHECK ((loai_buoc = ANY (ARRAY['XEM_BAI_HOC'::text, 'LAM_CAU_HOI_LUYEN_TAP'::text, 'LAM_BAI_KIEM_TRA'::text])))"
+    },
+    {
+      "name": "buoc_lo_trinh_trang_thai_check",
+      "type": "c",
+      "table": "buoc_lo_trinh",
+      "definition": "CHECK ((trang_thai = ANY (ARRAY['CHUA_LAM'::text, 'HOAN_THANH'::text])))"
+    },
+    {
+      "name": "buoc_lo_trinh_check",
+      "type": "c",
+      "table": "buoc_lo_trinh",
+      "definition": "CHECK ((((loai_buoc = 'XEM_BAI_HOC'::text) AND (bai_hoc_id IS NOT NULL)) OR ((loai_buoc = 'LAM_BAI_KIEM_TRA'::text) AND (bai_kiem_tra_id IS NOT NULL)) OR ((loai_buoc = 'LAM_CAU_HOI_LUYEN_TAP'::text) AND (chu_de_id IS NOT NULL) AND (so_cau_luyen_tap IS NOT NULL) AND (bai_kiem_tra_id IS NOT NULL))))"
+    },
+    {
+      "name": "buoc_lo_trinh_lo_trinh_id_thu_tu_key",
+      "type": "u",
+      "table": "buoc_lo_trinh",
+      "definition": "UNIQUE (lo_trinh_id, thu_tu)"
+    },
+    {
+      "name": "buoc_lo_trinh_lo_trinh_id_fkey",
+      "type": "f",
+      "table": "buoc_lo_trinh",
+      "definition": "FOREIGN KEY (lo_trinh_id) REFERENCES lo_trinh_hoc_tap(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "buoc_lo_trinh_chu_de_id_fkey",
+      "type": "f",
+      "table": "buoc_lo_trinh",
+      "definition": "FOREIGN KEY (chu_de_id) REFERENCES chu_de(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "buoc_lo_trinh_bai_hoc_id_fkey",
+      "type": "f",
+      "table": "buoc_lo_trinh",
+      "definition": "FOREIGN KEY (bai_hoc_id) REFERENCES bai_hoc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "buoc_lo_trinh_bai_kiem_tra_id_fkey",
+      "type": "f",
+      "table": "buoc_lo_trinh",
+      "definition": "FOREIGN KEY (bai_kiem_tra_id) REFERENCES bai_kiem_tra(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "hoc_vien_quan_tam_pkey",
+      "type": "p",
+      "table": "hoc_vien_quan_tam",
+      "definition": "PRIMARY KEY (hoc_vien_id, linh_vuc_id)"
+    },
+    {
+      "name": "hoc_vien_quan_tam_hoc_vien_id_fkey",
+      "type": "f",
+      "table": "hoc_vien_quan_tam",
+      "definition": "FOREIGN KEY (hoc_vien_id) REFERENCES nguoi_dung(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "hoc_vien_quan_tam_linh_vuc_id_fkey",
+      "type": "f",
+      "table": "hoc_vien_quan_tam",
+      "definition": "FOREIGN KEY (linh_vuc_id) REFERENCES linh_vuc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "lich_su_tim_kiem_pkey",
+      "type": "p",
+      "table": "lich_su_tim_kiem",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "lich_su_tim_kiem_nguoi_dung_id_fkey",
+      "type": "f",
+      "table": "lich_su_tim_kiem",
+      "definition": "FOREIGN KEY (nguoi_dung_id) REFERENCES nguoi_dung(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "luot_xem_khoa_hoc_pkey",
+      "type": "p",
+      "table": "luot_xem_khoa_hoc",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "luot_xem_khoa_hoc_nguoi_dung_id_fkey",
+      "type": "f",
+      "table": "luot_xem_khoa_hoc",
+      "definition": "FOREIGN KEY (nguoi_dung_id) REFERENCES nguoi_dung(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "luot_xem_khoa_hoc_khoa_hoc_id_fkey",
+      "type": "f",
+      "table": "luot_xem_khoa_hoc",
+      "definition": "FOREIGN KEY (khoa_hoc_id) REFERENCES khoa_hoc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "goi_y_khoa_hoc_diem_phu_hop_check",
+      "type": "c",
+      "table": "goi_y_khoa_hoc",
+      "definition": "CHECK (((diem_phu_hop >= (0)::numeric) AND (diem_phu_hop <= (1)::numeric)))"
+    },
+    {
+      "name": "goi_y_khoa_hoc_pkey",
+      "type": "p",
+      "table": "goi_y_khoa_hoc",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "goi_y_khoa_hoc_hoc_vien_id_fkey",
+      "type": "f",
+      "table": "goi_y_khoa_hoc",
+      "definition": "FOREIGN KEY (hoc_vien_id) REFERENCES nguoi_dung(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "goi_y_khoa_hoc_khoa_hoc_id_fkey",
+      "type": "f",
+      "table": "goi_y_khoa_hoc",
+      "definition": "FOREIGN KEY (khoa_hoc_id) REFERENCES khoa_hoc(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "nhat_ky_ai_muc_dich_check",
+      "type": "c",
+      "table": "nhat_ky_ai",
+      "definition": "CHECK ((muc_dich = ANY (ARRAY['SINH_CAU_HOI'::text, 'NHAN_XET_NANG_LUC'::text, 'LO_TRINH'::text, 'GOI_Y_KHOA_HOC'::text])))"
+    },
+    {
+      "name": "nhat_ky_ai_pkey",
+      "type": "p",
+      "table": "nhat_ky_ai",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "nhat_ky_ai_nguoi_dung_id_fkey",
+      "type": "f",
+      "table": "nhat_ky_ai",
+      "definition": "FOREIGN KEY (nguoi_dung_id) REFERENCES nguoi_dung(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "vai_tro_check",
+      "type": "c",
+      "table": "vai_tro",
+      "definition": "CHECK ((((id = 1) AND (ma_vai_tro = 'ADMIN'::text)) OR ((id = 2) AND (ma_vai_tro = 'GIANG_VIEN'::text)) OR ((id = 3) AND (ma_vai_tro = 'HOC_VIEN'::text))))"
+    },
+    {
+      "name": "doan_tai_lieu_check",
+      "type": "c",
+      "table": "doan_tai_lieu",
+      "definition": "CHECK ((trang_ket_thuc >= trang_bat_dau))"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "luot_lam_bai",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "goi_y_khoa_hoc_phan_hoi_check",
+      "type": "c",
+      "table": "goi_y_khoa_hoc",
+      "definition": "CHECK ((phan_hoi = ANY (ARRAY['HUU_ICH'::text, 'KHONG_PHU_HOP'::text])))"
+    },
+    {
+      "name": "ck_khoa_embedding",
+      "type": "c",
+      "table": "khoa_hoc",
+      "definition": "CHECK ((((embedding IS NULL) AND (embedding_model IS NULL) AND (embedding_updated_at IS NULL)) OR ((embedding IS NOT NULL) AND (embedding_model = 'sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2'::text) AND (embedding_model IS NOT NULL) AND (embedding_updated_at IS NOT NULL) AND (vector_norm(embedding) > (0)::double precision))))"
+    },
+    {
+      "name": "chu_de_bkt_p_l0_check",
+      "type": "c",
+      "table": "chu_de",
+      "definition": "CHECK (((bkt_p_l0 >= (0)::double precision) AND (bkt_p_l0 <= (1)::double precision)))"
+    },
+    {
+      "name": "chu_de_bkt_p_t_check",
+      "type": "c",
+      "table": "chu_de",
+      "definition": "CHECK (((bkt_p_t >= (0)::double precision) AND (bkt_p_t <= (1)::double precision)))"
+    },
+    {
+      "name": "chu_de_bkt_p_g_check",
+      "type": "c",
+      "table": "chu_de",
+      "definition": "CHECK (((bkt_p_g > (0)::double precision) AND (bkt_p_g < (1)::double precision)))"
+    },
+    {
+      "name": "chu_de_bkt_p_s_check",
+      "type": "c",
+      "table": "chu_de",
+      "definition": "CHECK (((bkt_p_s > (0)::double precision) AND (bkt_p_s < (1)::double precision)))"
+    },
+    {
+      "name": "ck_bkt_phan_biet",
+      "type": "c",
+      "table": "chu_de",
+      "definition": "CHECK (((bkt_p_g + bkt_p_s) < (1)::double precision))"
+    },
+    {
+      "name": "uq_tai_lieu_duong_dan",
+      "type": "u",
+      "table": "tai_lieu",
+      "definition": "UNIQUE (duong_dan)"
+    },
+    {
+      "name": "tai_lieu_pham_vi_check",
+      "type": "c",
+      "table": "tai_lieu",
+      "definition": "CHECK ((pham_vi = ANY (ARRAY['NOI_BO'::text, 'HOC_VIEN'::text])))"
+    },
+    {
+      "name": "tai_lieu_kich_thuoc_byte_check",
+      "type": "c",
+      "table": "tai_lieu",
+      "definition": "CHECK (((kich_thuoc_byte >= 1) AND (kich_thuoc_byte <= 20971520)))"
+    },
+    {
+      "name": "tai_lieu_mime_type_check",
+      "type": "c",
+      "table": "tai_lieu",
+      "definition": "CHECK ((mime_type = 'application/pdf'::text))"
+    },
+    {
+      "name": "tai_lieu_so_trang_check",
+      "type": "c",
+      "table": "tai_lieu",
+      "definition": "CHECK ((so_trang > 0))"
+    },
+    {
+      "name": "tai_lieu_ma_bam_sha256_check",
+      "type": "c",
+      "table": "tai_lieu",
+      "definition": "CHECK ((ma_bam_sha256 ~ '^[a-f0-9]{64}$'::text))"
+    },
+    {
+      "name": "ck_tai_lieu_pdf",
+      "type": "c",
+      "table": "tai_lieu",
+      "definition": "CHECK (((loai_file = 'PDF'::text) AND (duong_dan ~ '^[1-9][0-9]*/[A-Za-z0-9_-]+[.]pdf$'::text) AND (split_part(duong_dan, '/'::text, 1) = (khoa_hoc_id)::text)))"
+    },
+    {
+      "name": "ck_tai_lieu_xu_ly",
+      "type": "c",
+      "table": "tai_lieu",
+      "definition": "CHECK (((trang_thai_xu_ly <> 'HOAN_TAT'::text) OR ((length(btrim(noi_dung_trich_xuat)) > 0) AND (noi_dung_trich_xuat IS NOT NULL) AND (so_trang IS NOT NULL) AND (ngay_xu_ly IS NOT NULL))))"
+    },
+    {
+      "name": "doan_tai_lieu_noi_dung_check",
+      "type": "c",
+      "table": "doan_tai_lieu",
+      "definition": "CHECK ((length(btrim(noi_dung)) > 0))"
+    },
+    {
+      "name": "doan_tai_lieu_trang_bat_dau_check",
+      "type": "c",
+      "table": "doan_tai_lieu",
+      "definition": "CHECK ((trang_bat_dau > 0))"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "luot_xem_khoa_hoc",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "doan_tai_lieu_thu_tu_check",
+      "type": "c",
+      "table": "doan_tai_lieu",
+      "definition": "CHECK ((thu_tu > 0))"
+    },
+    {
+      "name": "doan_tai_lieu_check1",
+      "type": "c",
+      "table": "doan_tai_lieu",
+      "definition": "CHECK ((((embedding IS NULL) AND (embedding_model IS NULL)) OR ((embedding IS NOT NULL) AND (embedding_model IS NOT NULL) AND (embedding_model = 'sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2'::text) AND (vector_norm(embedding) > (0)::double precision))))"
+    },
+    {
+      "name": "doan_tai_lieu_pkey",
+      "type": "p",
+      "table": "doan_tai_lieu",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "doan_tai_lieu_tai_lieu_id_thu_tu_key",
+      "type": "u",
+      "table": "doan_tai_lieu",
+      "definition": "UNIQUE (tai_lieu_id, thu_tu)"
+    },
+    {
+      "name": "doan_tai_lieu_tai_lieu_id_fkey",
+      "type": "f",
+      "table": "doan_tai_lieu",
+      "definition": "FOREIGN KEY (tai_lieu_id) REFERENCES tai_lieu(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "cau_hoi_doan_tai_lieu_pkey",
+      "type": "p",
+      "table": "cau_hoi_doan_tai_lieu",
+      "definition": "PRIMARY KEY (cau_hoi_id, doan_tai_lieu_id)"
+    },
+    {
+      "name": "cau_hoi_doan_tai_lieu_cau_hoi_id_fkey",
+      "type": "f",
+      "table": "cau_hoi_doan_tai_lieu",
+      "definition": "FOREIGN KEY (cau_hoi_id) REFERENCES cau_hoi(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "cau_hoi_doan_tai_lieu_doan_tai_lieu_id_fkey",
+      "type": "f",
+      "table": "cau_hoi_doan_tai_lieu",
+      "definition": "FOREIGN KEY (doan_tai_lieu_id) REFERENCES doan_tai_lieu(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "nang_luc_hoc_vien_xac_suat_thanh_thao_check",
+      "type": "c",
+      "table": "nang_luc_hoc_vien",
+      "definition": "CHECK (((xac_suat_thanh_thao >= (0)::double precision) AND (xac_suat_thanh_thao <= (1)::double precision)))"
+    },
+    {
+      "name": "nang_luc_hoc_vien_tong_so_cau_da_lam_check",
+      "type": "c",
+      "table": "nang_luc_hoc_vien",
+      "definition": "CHECK ((tong_so_cau_da_lam >= 0))"
+    },
+    {
+      "name": "nang_luc_hoc_vien_check",
+      "type": "c",
+      "table": "nang_luc_hoc_vien",
+      "definition": "CHECK (((tong_so_cau_dung >= 0) AND (tong_so_cau_dung <= tong_so_cau_da_lam)))"
+    },
+    {
+      "name": "nang_luc_hoc_vien_pkey",
+      "type": "p",
+      "table": "nang_luc_hoc_vien",
+      "definition": "PRIMARY KEY (hoc_vien_id, chu_de_id)"
+    },
+    {
+      "name": "nang_luc_hoc_vien_hoc_vien_id_fkey",
+      "type": "f",
+      "table": "nang_luc_hoc_vien",
+      "definition": "FOREIGN KEY (hoc_vien_id) REFERENCES nguoi_dung(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "nang_luc_hoc_vien_chu_de_id_fkey",
+      "type": "f",
+      "table": "nang_luc_hoc_vien",
+      "definition": "FOREIGN KEY (chu_de_id) REFERENCES chu_de(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "chu_de_tien_quyet_check",
+      "type": "c",
+      "table": "chu_de_tien_quyet",
+      "definition": "CHECK ((chu_de_id <> chu_de_tien_quyet_id))"
+    },
+    {
+      "name": "chu_de_tien_quyet_pkey",
+      "type": "p",
+      "table": "chu_de_tien_quyet",
+      "definition": "PRIMARY KEY (chu_de_id, chu_de_tien_quyet_id)"
+    },
+    {
+      "name": "chu_de_tien_quyet_chu_de_id_fkey",
+      "type": "f",
+      "table": "chu_de_tien_quyet",
+      "definition": "FOREIGN KEY (chu_de_id) REFERENCES chu_de(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "chu_de_tien_quyet_chu_de_tien_quyet_id_fkey",
+      "type": "f",
+      "table": "chu_de_tien_quyet",
+      "definition": "FOREIGN KEY (chu_de_tien_quyet_id) REFERENCES chu_de(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "vai_tro",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "goi_y_khoa_hoc",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "khoa_hoc",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "chu_de",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "bai_kiem_tra_muc_dich_check",
+      "type": "c",
+      "table": "bai_kiem_tra",
+      "definition": "CHECK ((muc_dich = ANY (ARRAY['DANH_GIA'::text, 'LUYEN_TAP'::text])))"
+    },
+    {
+      "name": "bai_kiem_tra_pham_vi_check",
+      "type": "c",
+      "table": "bai_kiem_tra",
+      "definition": "CHECK ((pham_vi = ANY (ARRAY['KHOA_HOC'::text, 'CA_NHAN'::text])))"
+    },
+    {
+      "name": "bai_kiem_tra_hoc_vien_id_fkey",
+      "type": "f",
+      "table": "bai_kiem_tra",
+      "definition": "FOREIGN KEY (hoc_vien_id) REFERENCES nguoi_dung(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "ck_de_ca_nhan",
+      "type": "c",
+      "table": "bai_kiem_tra",
+      "definition": "CHECK (((pham_vi = 'CA_NHAN'::text) = (hoc_vien_id IS NOT NULL)))"
+    },
+    {
+      "name": "ck_thoi_gian_de",
+      "type": "c",
+      "table": "bai_kiem_tra",
+      "definition": "CHECK (((thoi_gian_phut >= 1) AND (thoi_gian_phut <= 1440)))"
+    },
+    {
+      "name": "ck_diem_dat",
+      "type": "c",
+      "table": "bai_kiem_tra",
+      "definition": "CHECK (((diem_dat >= (0)::numeric) AND (diem_dat <= (100)::numeric)))"
+    },
+    {
+      "name": "luot_lam_bai_tong_so_cau_check",
+      "type": "c",
+      "table": "luot_lam_bai",
+      "definition": "CHECK ((tong_so_cau >= 0))"
+    },
+    {
+      "name": "luot_lam_bai_diem_toi_da_check",
+      "type": "c",
+      "table": "luot_lam_bai",
+      "definition": "CHECK ((diem_toi_da >= (0)::numeric))"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "tai_lieu",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "doan_tai_lieu",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "cau_hoi_doan_tai_lieu",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "nang_luc_hoc_vien",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "ck_ket_qua_luot",
+      "type": "c",
+      "table": "luot_lam_bai",
+      "definition": "CHECK (((so_cau_dung >= 0) AND (so_cau_dung <= tong_so_cau) AND ((tong_diem >= (0)::numeric) AND (tong_diem <= diem_toi_da)) AND ((ty_le_dung >= (0)::numeric) AND (ty_le_dung <= (100)::numeric)) AND (han_nop > thoi_gian_bat_dau) AND ((thoi_gian_nop IS NULL) OR (thoi_gian_nop >= thoi_gian_bat_dau)) AND ((trang_thai = 'DANG_LAM'::text) = (thoi_gian_nop IS NULL))))"
+    },
+    {
+      "name": "danh_gia_nang_luc_xac_suat_truoc_check",
+      "type": "c",
+      "table": "danh_gia_nang_luc",
+      "definition": "CHECK (((xac_suat_truoc >= (0)::double precision) AND (xac_suat_truoc <= (1)::double precision)))"
+    },
+    {
+      "name": "danh_gia_nang_luc_xac_suat_sau_check",
+      "type": "c",
+      "table": "danh_gia_nang_luc",
+      "definition": "CHECK (((xac_suat_sau >= (0)::double precision) AND (xac_suat_sau <= (1)::double precision)))"
+    },
+    {
+      "name": "ck_danh_gia",
+      "type": "c",
+      "table": "danh_gia_nang_luc",
+      "definition": "CHECK (((so_cau > 0) AND ((so_cau_dung >= 0) AND (so_cau_dung <= so_cau)) AND ((ty_le_dung >= (0)::numeric) AND (ty_le_dung <= (100)::numeric))))"
+    },
+    {
+      "name": "buoc_lo_trinh_luot_hoan_thanh_id_fkey",
+      "type": "f",
+      "table": "buoc_lo_trinh",
+      "definition": "FOREIGN KEY (luot_hoan_thanh_id) REFERENCES luot_lam_bai(id) ON DELETE RESTRICT"
+    },
+    {
+      "name": "ck_buoc_loai",
+      "type": "c",
+      "table": "buoc_lo_trinh",
+      "definition": "CHECK ((((loai_buoc = 'XEM_BAI_HOC'::text) AND (bai_hoc_id IS NOT NULL) AND (bai_kiem_tra_id IS NULL) AND (so_cau_luyen_tap IS NULL) AND (luot_hoan_thanh_id IS NULL)) OR ((loai_buoc = 'LAM_CAU_HOI_LUYEN_TAP'::text) AND (bai_hoc_id IS NULL) AND (bai_kiem_tra_id IS NOT NULL) AND (chu_de_id IS NOT NULL) AND (so_cau_luyen_tap > 0)) OR ((loai_buoc = 'LAM_BAI_KIEM_TRA'::text) AND (bai_hoc_id IS NULL) AND (bai_kiem_tra_id IS NOT NULL) AND (so_cau_luyen_tap IS NULL))))"
+    },
+    {
+      "name": "chuong_thu_tu_check",
+      "type": "c",
+      "table": "chuong",
+      "definition": "CHECK ((thu_tu > 0))"
+    },
+    {
+      "name": "bai_hoc_check",
+      "type": "c",
+      "table": "bai_hoc",
+      "definition": "CHECK (((thu_tu > 0) AND ((thoi_luong IS NULL) OR (thoi_luong > 0))))"
+    },
+    {
+      "name": "ck_noi_dung_bai",
+      "type": "c",
+      "table": "bai_hoc",
+      "definition": "CHECK ((((loai_noi_dung = 'VAN_BAN'::text) AND (noi_dung IS NOT NULL) AND (length(btrim(noi_dung)) > 0) AND (duong_dan IS NULL)) OR ((loai_noi_dung = ANY (ARRAY['VIDEO'::text, 'TAI_LIEU'::text])) AND (duong_dan IS NOT NULL) AND (length(btrim(duong_dan)) > 0) AND (noi_dung IS NULL))))"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "chu_de_tien_quyet",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "bai_kiem_tra",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "lua_chon_check",
+      "type": "c",
+      "table": "lua_chon",
+      "definition": "CHECK (((thu_tu > 0) AND (length(btrim(noi_dung)) > 0)))"
+    },
+    {
+      "name": "cau_hoi_noi_dung_check",
+      "type": "c",
+      "table": "cau_hoi",
+      "definition": "CHECK ((length(btrim(noi_dung)) > 0))"
+    },
+    {
+      "name": "ck_nguoi_duyet",
+      "type": "c",
+      "table": "cau_hoi",
+      "definition": "CHECK (((trang_thai_duyet <> 'DA_DUYET'::text) OR (nguoi_duyet_id IS NOT NULL)))"
+    },
+    {
+      "name": "bai_kiem_tra_cau_hoi_bai_kiem_tra_id_thu_tu_key",
+      "type": "u",
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "UNIQUE (bai_kiem_tra_id, thu_tu) DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "bai_kiem_tra_cau_hoi_check",
+      "type": "c",
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "CHECK (((thu_tu > 0) AND (diem > (0)::numeric)))"
+    },
+    {
+      "name": "buoc_lo_trinh_thu_tu_check",
+      "type": "c",
+      "table": "buoc_lo_trinh",
+      "definition": "CHECK ((thu_tu > 0))"
+    },
+    {
+      "name": "nhat_ky_ai_so_token_check",
+      "type": "c",
+      "table": "nhat_ky_ai",
+      "definition": "CHECK (((so_token IS NULL) OR (so_token >= 0)))"
+    },
+    {
+      "name": "tien_do_bai_hoc_check",
+      "type": "c",
+      "table": "tien_do_bai_hoc",
+      "definition": "CHECK (((trang_thai = 'HOAN_THANH'::text) = (ngay_hoan_thanh IS NOT NULL)))"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "nguoi_dung",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "linh_vuc",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "the",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "khoa_hoc_the",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "dap_an",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "dang_ky_khoa_hoc",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "tra_loi",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "lo_trinh_hoc_tap",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "hoc_vien_quan_tam",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "lich_su_tim_kiem",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "danh_gia_nang_luc",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "chuong",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "bai_hoc",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "lua_chon",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "cau_hoi",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "buoc_lo_trinh",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "nhat_ky_ai",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "toan_ven",
+      "type": "t",
+      "table": "tien_do_bai_hoc",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "tach_cau",
+      "type": "t",
+      "table": "bai_kiem_tra_cau_hoi",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    },
+    {
+      "name": "tach_cau",
+      "type": "t",
+      "table": "bai_kiem_tra",
+      "definition": "TRIGGER DEFERRABLE INITIALLY DEFERRED"
+    }
+  ],
+  "asserts_enabled": "on",
+  "remaining_courses": 0,
+  "remaining_attempts": 0,
+  "remaining_auth_users": 0
+}
