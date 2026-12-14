@@ -1,5 +1,7 @@
 # Hiện trạng triển khai — Phase 06
 
+**Bảo trì bổ sung 14/12/2026:** Đã chuẩn bị README/setup/start cho clone chạy Windows, kiểm thử clone và rà soát chia sẻ Git hoàn tất tại mục 16. Project hiện có Git/GitHub; các ghi chép “chưa khởi tạo Git” bên dưới là lịch sử các phase trước. Không triển khai phase nghiệp vụ tiếp theo hoặc đổi Supabase.
+
 **Cập nhật:** 14/12/2026, Asia/Saigon. **Phase 06 hoàn thành trong phạm vi bàn giao: API/UI, migration được duyệt/applied, local/hosted tests PASS và luồng giảng viên thật đã được nghiệm thu. Dừng tại Phase 06.** Kết quả tại mục 15. Phase 00–02, Phase 04–05 đã bàn giao; Phase 03 còn giới hạn recovery/logout hosted đã ghi. Chưa triển khai học viên đăng ký học, upload PDF, bài kiểm tra hoặc AI. Mục 1–14 giữ lịch sử các phase trước.
 
 Trong **Phase 00**, chỉ tạo [ARCHITECTURE.md](ARCHITECTURE.md) và tài liệu này; không thay database, migration hoặc mã ứng dụng. Trong **Phase 01**, thêm backend/README/config/test và lockfile riêng, sửa .gitignore và cập nhật trạng thái; vẫn không thay schema/migration hoặc phát triển chức năng ngoài foundation.
@@ -664,3 +666,52 @@ Browser kiểm tra create/edit/all content kinds/preview text không XSS, topic 
 Giới hạn: không upload, video chỉ URL trực tiếp, tài liệu xem ở nguồn; không HTML rich text, drag/drop hoặc version/audit history table. Toàn cây có full text, chưa benchmark khóa lớn/lazy lesson loading. Lock/validator baseline chưa stress đa session; revision có ABA, không phải sequence. Mạng Auth có thể 503 như Phase 05; không bỏ kiểm tra hoặc tự retry ghi để ép thành công. Warning chunk và 3 advisor pre-existing giữ ngoài phạm vi; không tự sửa Auth settings/quyền managed function.
 
 **Điểm dừng cuối: Phase 06 hoàn thành, không chuyển phase tiếp theo.** Migration 20261214150115 được phép/applied/verified; dữ liệu thật được giữ nguyên, không dọn các chương/chủ đề/bài học người dùng vừa tạo. Người dùng xác nhận lưu và sắp xếp thành công, không cung cấp mật khẩu/token. Giữ Vite 127.0.0.1:5173 và Uvicorn 127.0.0.1:8000 chạy local để xem lại; server đã khởi động lại nạp route mới, OpenAPI có 21 paths. Chưa triển khai ứng dụng production/commit/push, chưa xây học viên đăng ký học, upload PDF, bài kiểm tra hoặc AI. Các giới hạn nêu trên vẫn được giữ rõ, không tuyên bố đã nghiệm thu HTTP JWT thật cho mọi case lỗi hoặc stress concurrency.
+
+## 16. Chuẩn bị chia sẻ repository trên Windows
+
+**Trạng thái: hoàn thành nhiệm vụ bảo trì, dừng tại đây; không phải Phase 07.** Ngày 14/12/2026, Asia/Saigon. Chi tiết phạm vi quét, bằng chứng và giới hạn tại [SHARING_AUDIT.md](SHARING_AUDIT.md).
+
+### 16.1 Hiện trạng và thay đổi
+
+Git hiện có branch main, origin https://github.com/ChrisDemon0811/E-Learning.git, HEAD 5a6c743 (Initial commit), working tree sạch khi bắt đầu và khớp remote main. Có 1 commit reachable, 215 tracked file/214 blob duy nhất; repository không shallow, không remote tag tại thời điểm kiểm tra. Root README trước nhiệm vụ chỉ còn tiêu đề E-Learning; đã viết lại tiếng Việt dựa trên backend/frontend README, pyproject/package.json/lock và cấu hình thực tế.
+
+- README.md: yêu cầu Python 3.13.x/Node.js 24.x, clone/setup/chỉ điền Publishable Key/start/manual/test, cấu trúc, troubleshooting, quyền Auth và phạm vi tính năng. Không yêu cầu Service Role Key, PostgreSQL hoặc Supabase MCP.
+- setup.ps1 mới: tự lấy root, kiểm tra công cụ, tạo/tái sử dụng .venv hợp lệ, pip theo development lock có hash + npm ci, copy .env.example chỉ khi thiếu bằng thao tác không overwrite. Không activate, cài công cụ DB hoặc xóa virtualenv lỗi. Python pip dùng -X utf8 để log đường dẫn có dấu đúng trên Windows.
+- start.ps1 mới: kiểm tra dependency/cấu hình key/cổng, mở hai terminal Uvicorn/Vite bằng EncodedCommand và literal path an toàn; không nhúng key trong command line, không tự kill process. Cổng cố định 8000/5173 khớp CORS/API đang có, báo PID terminal và cách dừng.
+- .gitattributes: source LF, PowerShell CRLF, binary không normalize. Cần vì clone core.autocrlf=true làm Prettier FAIL dù source logic không đổi; đã xác minh checkout mới dùng quy tắc này PASS.
+- docs/SHARING_AUDIT.md mới và cập nhật tài liệu này. Không đổi backend/frontend source, dependency/lockfile, env examples, .env thật, evidence/MCP hoặc file Supabase.
+
+Hai .env.example đã có đúng URL/ref E-Learning, API localhost/CORS và key placeholder; giữ nguyên, chỉ yêu cầu người dùng điền cùng Publishable Key ở backend/.env và frontend/.env. .env gốc vẫn ignore và hash sau thử giữ nguyên. Script không chạy migration đã áp dụng, reset, seed, bootstrap Admin hoặc ghi database.
+
+### 16.2 Rà soát chia sẻ
+
+Quét toàn bộ blob trong lịch sử Git và file tracked, kiểm tra secret/PAT/JWT/private key/API key/credential URL/password assignment, đối chiếu giá trị .env local mà không in giá trị. Kết quả **không phát hiện credential thật trong phạm vi quét**; kết quả pattern là placeholder, test âm và biến/thông báo trong code. Không rewrite history hoặc rotate credential khi chưa có phát hiện thật. Chỉ kết luận phạm vi refs đã đọc, không bảo đảm dữ liệu ngoài Git/issue/fork/deleted refs.
+
+5 JSON evidence là dictionary schema, kết quả triển khai baseline, metadata và log preflight; không thấy literal email/JWT hoặc tập row người dùng/token/password. MCP server config chỉ type/url và project_ref/features, không headers/env/auth token. Giữ nội dung lịch sử, giải thích đây không phải runtime dependency hoặc backup để import. UUID trong script bootstrap vận hành không phải credential/default account, setup không gọi. GitHub connector lỗi; Git HTTPS clone/ls-remote đã đối chiếu thành công. Không truy cập secret store/OAuth cá nhân ngoài repository.
+
+### 16.3 Kiểm thử
+
+Windows PowerShell 5.1.26100.10248, Python 3.13.14, Node.js 24.18.0, npm 11.16.0. Clone HTTPS vào .local-db/ với đường dẫn tiếng Việt/khoảng trắng/nháy đơn; overlay file chuẩn bị bàn giao vì chưa commit/push. Sau chỉnh EOL, tạo working files mới từ index clone có attributes mới, không sửa index workspace chính. Không coi remote commit cũ là đã chứa script mới.
+
+| Kiểm tra / lệnh thực tế | Kết quả |
+|---|---|
+| PowerShell AST ParseFile setup.ps1/start.ps1 | PASS |
+| `powershell.exe -NoProfile -ExecutionPolicy Bypass -File <clone>/setup.ps1` | PASS trên clone mới: Python 3.13 venv, hashed pip install, 239 npm packages, hai .env được tạo |
+| Setup chạy lại khi gọi từ TEMP | PASS: virtualenv tái sử dụng, SHA-256 hai .env không đổi |
+| Setup với .venv hiện hữu thiếu executable | PASS: từ chối và giữ nguyên, không tạo .env |
+| start.ps1 với key placeholder | PASS: từ chối trước launch, không in key |
+| start.ps1 khi cổng 8000 bận | PASS: exit 1, không dừng tiến trình hiện hữu |
+| start.ps1 với config đúng và cổng trống | PASS: hai terminal thật, FastAPI/Vite từ clone khởi động thành công |
+| HTTP từ clone | PASS: frontend HTML/module, health, readiness Supabase đều 200; CORS 5173 đúng, OpenAPI 21 paths. Chỉ GET/read-only |
+| Clone backend pytest | **202 PASS, 1 SKIP** live opt-in |
+| Clone backend ruff check / format / mypy / pip check | PASS, 42 file format/32 source typed, dependency không conflict |
+| Clone frontend lint / typecheck / format:check | PASS; trước sửa EOL format FAIL 68 file, sau fresh checkout LF PASS |
+| Clone frontend `npm.cmd test` / `npm.cmd run build` | **60 PASS** unit, build PASS; warning main chunk >500 kB có trước vẫn tồn tại |
+| Git .env ignore / source scope / diff --check | PASS; không có diff app source, env examples, evidence, MCP hoặc Supabase; index chính không staged changes |
+| PowerShell 7 runtime / full Playwright trong clone | **NOT RUN**: máy không có pwsh; không đổi mã nghiệp vụ nên dùng unit/lint/type/build và probe server thật, không gọi đó là E2E browser PASS mới |
+
+Đã sửa lỗi pip CP1252 bằng -X utf8 và kiểm thử lại clone mới, không che lỗi đầu. Đã khắc phục source CRLF từ Git checkout bằng attributes, không đổi Prettier hoặc format hàng loạt code. Chỉ dừng cây tiến trình test được xác minh, gỡ Publishable Key sao chép khỏi clone và khôi phục Uvicorn/Vite workspace gốc. Giữ nguyên session/dữ liệu Supabase; không đăng ký fixture Auth hoặc gọi RPC ghi trong nhiệm vụ này.
+
+### 16.4 Điểm dừng
+
+Sẵn sàng để người quản lý review README.md, setup.ps1, start.ps1, .gitattributes, SHARING_AUDIT.md và cập nhật status. **Chưa commit/push**; thành viên chỉ clone được các thay đổi mới sau khi người dùng đưa chúng lên GitHub. Không thay đổi architecture/business logic hoặc Supabase, không phát triển phase tiếp theo. Giới hạn quét pattern, PowerShell 7 chưa nghiệm thu và warning build được ghi rõ, không tuyên bố bảo mật tuyệt đối hoặc hỗ trợ offline/máy Windows vừa cài.

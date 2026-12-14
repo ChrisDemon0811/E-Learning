@@ -1,2 +1,13 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Reproducible checkouts: Prettier expects LF even with core.autocrlf=true on Windows.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.gif -text
+*.webp -text
+*.ico -text
+*.woff -text
+*.woff2 -text
+*.pdf -text
+*.zip -text
